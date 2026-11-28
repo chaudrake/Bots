@@ -1,14 +1,3 @@
-2026-11-23 17:46:32,487 - INFO - Fichier historique: /home/runner/work/Bots/Bots/maires/tweeted_maires.txt
-2026-11-23 17:46:32,574 - INFO - Historique chargé: 1912 maires déjà tweetés
-2026-11-23 17:46:32,597 - INFO - Nombre de maires actifs uniques: 34637
-2026-11-23 17:46:32,597 - INFO - Nombre de maires déjà tweetés: 1912
-2026-11-23 17:46:32,599 - INFO - Sélectionné: 64420 - Sébastien LAPEYRE (nouveau maire)
-2026-11-23 17:46:32,601 - INFO - Tweet: 🏛 Le #maire de Ogenne-Camptort (Pyrénées-Atlantiques) est Sébastien LAPEYRE (43 ans) #MairesdeFrance 🇫🇷
-2026-11-23 17:46:32,883 - INFO - Sauvegarde effectuée: 64420 - Sébastien LAPEYRE
-2026-11-23 17:46:32,883 - INFO - Succès: Response(data={'edit_history_tweet_ids': [''], 'id': '2124922562744643735', 'text': '🏛 Le #maire de Ogenne-Camptort (Pyrénées-Atlantiques) est Sébastien LAPEYRE (43 ans) #MairesdeFrance 🇫🇷'}, includes={}, errors=[], meta={})
-2026-11-23 17:46:32,885 - INFO - === Fin ===
-2026-11-24 11:46:34,095 - INFO - === Démarrage Maires ===
-2026-11-24 11:46:34,095 - INFO - WORKING_DIR: /home/runner/work/Bots/Bots/maires
 2026-11-24 11:46:34,095 - INFO - Fichier historique: /home/runner/work/Bots/Bots/maires/tweeted_maires.txt
 2026-11-24 11:46:34,182 - INFO - Historique chargé: 1913 maires déjà tweetés
 2026-11-24 11:46:34,203 - INFO - Nombre de maires actifs uniques: 34637
@@ -106,3 +95,14 @@
 2026-11-28 11:46:31,048 - INFO - Sauvegarde effectuée: 72273 - Anthony FRILEUX
 2026-11-28 11:46:31,048 - INFO - Succès: Response(data={'edit_history_tweet_ids': [''], 'id': '2126643897216684440', 'text': '🏛 Le #maire de Saint-Christophe-Du-Jambet (Sarthe) est Anthony FRILEUX (48 ans) #MairesdeFrance 🇫🇷'}, includes={}, errors=[], meta={})
 2026-11-28 11:46:31,050 - INFO - === Fin ===
+2026-11-28 17:46:32,626 - INFO - === Démarrage Maires ===
+2026-11-28 17:46:32,626 - INFO - WORKING_DIR: /home/runner/work/Bots/Bots/maires
+2026-11-28 17:46:32,626 - INFO - Fichier historique: /home/runner/work/Bots/Bots/maires/tweeted_maires.txt
+2026-11-28 17:46:32,693 - INFO - Historique chargé: 1922 maires déjà tweetés
+2026-11-28 17:46:32,709 - INFO - Nombre de maires actifs uniques: 34637
+2026-11-28 17:46:32,709 - INFO - Nombre de maires déjà tweetés: 1922
+2026-11-28 17:46:32,711 - INFO - Sélectionné: 25539 - Mathieu GAGLIARDI (nouveau maire)
+2026-11-28 17:46:32,712 - INFO - Tweet: 🏛 Le #maire de Seloncourt (Doubs) est Mathieu GAGLIARDI (39 ans) #MairesdeFrance 🇫🇷
+2026-11-28 17:46:32,950 - INFO - Sauvegarde effectuée: 25539 - Mathieu GAGLIARDI
+2026-11-28 17:46:32,951 - INFO - Succès: Response(data={'edit_history_tweet_ids': [''], 'id': '2126734502315614714', 'text': '🏛 Le #maire de Seloncourt (Doubs) est Mathieu GAGLIARDI (39 ans) #MairesdeFrance 🇫🇷'}, includes={}, errors=[], meta={})
+2026-11-28 17:46:32,953 - INFO - === Fin ===
