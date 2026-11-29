@@ -1,14 +1,3 @@
-2026-11-24 11:46:34,095 - INFO - Fichier historique: /home/runner/work/Bots/Bots/maires/tweeted_maires.txt
-2026-11-24 11:46:34,182 - INFO - Historique chargé: 1913 maires déjà tweetés
-2026-11-24 11:46:34,203 - INFO - Nombre de maires actifs uniques: 34637
-2026-11-24 11:46:34,203 - INFO - Nombre de maires déjà tweetés: 1913
-2026-11-24 11:46:34,204 - INFO - Sélectionné: 68205 - Françoise BOOG (nouveau maire)
-2026-11-24 11:46:34,206 - INFO - Tweet: 🏛 La #maire de Meyenheim (Haut-Rhin) est Françoise BOOG (66 ans) #MairesdeFrance 🇫🇷
-2026-11-24 11:46:34,434 - INFO - Sauvegarde effectuée: 68205 - Françoise BOOG
-2026-11-24 11:46:34,434 - INFO - Succès: Response(data={'edit_history_tweet_ids': [''], 'id': '2125194360153387181', 'text': '🏛 La #maire de Meyenheim (Haut-Rhin) est Françoise BOOG (66 ans) #MairesdeFrance 🇫🇷'}, includes={}, errors=[], meta={})
-2026-11-24 11:46:34,436 - INFO - === Fin ===
-2026-11-24 17:46:34,758 - INFO - === Démarrage Maires ===
-2026-11-24 17:46:34,758 - INFO - WORKING_DIR: /home/runner/work/Bots/Bots/maires
 2026-11-24 17:46:34,758 - INFO - Fichier historique: /home/runner/work/Bots/Bots/maires/tweeted_maires.txt
 2026-11-24 17:46:34,851 - INFO - Historique chargé: 1914 maires déjà tweetés
 2026-11-24 17:46:34,874 - INFO - Nombre de maires actifs uniques: 34637
@@ -106,3 +95,14 @@
 2026-11-28 17:46:32,950 - INFO - Sauvegarde effectuée: 25539 - Mathieu GAGLIARDI
 2026-11-28 17:46:32,951 - INFO - Succès: Response(data={'edit_history_tweet_ids': [''], 'id': '2126734502315614714', 'text': '🏛 Le #maire de Seloncourt (Doubs) est Mathieu GAGLIARDI (39 ans) #MairesdeFrance 🇫🇷'}, includes={}, errors=[], meta={})
 2026-11-28 17:46:32,953 - INFO - === Fin ===
+2026-11-29 11:46:26,878 - INFO - === Démarrage Maires ===
+2026-11-29 11:46:26,878 - INFO - WORKING_DIR: /home/runner/work/Bots/Bots/maires
+2026-11-29 11:46:26,878 - INFO - Fichier historique: /home/runner/work/Bots/Bots/maires/tweeted_maires.txt
+2026-11-29 11:46:26,935 - INFO - Historique chargé: 1923 maires déjà tweetés
+2026-11-29 11:46:26,947 - INFO - Nombre de maires actifs uniques: 34637
+2026-11-29 11:46:26,948 - INFO - Nombre de maires déjà tweetés: 1923
+2026-11-29 11:46:26,948 - INFO - Sélectionné: 09016 - Bernard FARANDOU (nouveau maire)
+2026-11-29 11:46:26,950 - INFO - Tweet: 🏛 Le #maire de Arnave (Territoire de Belfort) est Bernard FARANDOU (76 ans) #MairesdeFrance 🇫🇷
+2026-11-29 11:46:27,239 - INFO - Sauvegarde effectuée: 09016 - Bernard FARANDOU
+2026-11-29 11:46:27,239 - INFO - Succès: Response(data={'edit_history_tweet_ids': [''], 'id': '2127006269235949925', 'text': '🏛 Le #maire de Arnave (Territoire de Belfort) est Bernard FARANDOU (76 ans) #MairesdeFrance 🇫🇷'}, includes={}, errors=[], meta={})
+2026-11-29 11:46:27,241 - INFO - === Fin ===
