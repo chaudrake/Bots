@@ -1,14 +1,3 @@
-2026-11-24 17:46:34,758 - INFO - Fichier historique: /home/runner/work/Bots/Bots/maires/tweeted_maires.txt
-2026-11-24 17:46:34,851 - INFO - Historique chargé: 1914 maires déjà tweetés
-2026-11-24 17:46:34,874 - INFO - Nombre de maires actifs uniques: 34637
-2026-11-24 17:46:34,874 - INFO - Nombre de maires déjà tweetés: 1914
-2026-11-24 17:46:34,876 - INFO - Sélectionné: 33302 - Patrick FOURREAU (nouveau maire)
-2026-11-24 17:46:34,878 - INFO - Tweet: 🏛 Le #maire de Néac (Gironde) est Patrick FOURREAU (54 ans) #MairesdeFrance 🇫🇷
-2026-11-24 17:46:35,155 - INFO - Sauvegarde effectuée: 33302 - Patrick FOURREAU
-2026-11-24 17:46:35,155 - INFO - Succès: Response(data={'edit_history_tweet_ids': [''], 'id': '2125284960097464376', 'text': '🏛 Le #maire de Néac (Gironde) est Patrick FOURREAU (54 ans) #MairesdeFrance 🇫🇷'}, includes={}, errors=[], meta={})
-2026-11-24 17:46:35,157 - INFO - === Fin ===
-2026-11-25 11:46:32,710 - INFO - === Démarrage Maires ===
-2026-11-25 11:46:32,710 - INFO - WORKING_DIR: /home/runner/work/Bots/Bots/maires
 2026-11-25 11:46:32,710 - INFO - Fichier historique: /home/runner/work/Bots/Bots/maires/tweeted_maires.txt
 2026-11-25 11:46:32,804 - INFO - Historique chargé: 1915 maires déjà tweetés
 2026-11-25 11:46:32,825 - INFO - Nombre de maires actifs uniques: 34637
@@ -106,3 +95,14 @@
 2026-11-29 11:46:27,239 - INFO - Sauvegarde effectuée: 09016 - Bernard FARANDOU
 2026-11-29 11:46:27,239 - INFO - Succès: Response(data={'edit_history_tweet_ids': [''], 'id': '2127006269235949925', 'text': '🏛 Le #maire de Arnave (Territoire de Belfort) est Bernard FARANDOU (76 ans) #MairesdeFrance 🇫🇷'}, includes={}, errors=[], meta={})
 2026-11-29 11:46:27,241 - INFO - === Fin ===
+2026-11-29 17:46:28,834 - INFO - === Démarrage Maires ===
+2026-11-29 17:46:28,834 - INFO - WORKING_DIR: /home/runner/work/Bots/Bots/maires
+2026-11-29 17:46:28,834 - INFO - Fichier historique: /home/runner/work/Bots/Bots/maires/tweeted_maires.txt
+2026-11-29 17:46:28,902 - INFO - Historique chargé: 1924 maires déjà tweetés
+2026-11-29 17:46:28,919 - INFO - Nombre de maires actifs uniques: 34637
+2026-11-29 17:46:28,919 - INFO - Nombre de maires déjà tweetés: 1924
+2026-11-29 17:46:28,920 - INFO - Sélectionné: 80181 - Hélène ATTAGNANT (nouveau maire)
+2026-11-29 17:46:28,921 - INFO - Tweet: 🏛 La #maire de Cayeux-En-Santerre (Somme) est Hélène ATTAGNANT (56 ans) #MairesdeFrance 🇫🇷
+2026-11-29 17:46:29,131 - INFO - Sauvegarde effectuée: 80181 - Hélène ATTAGNANT
+2026-11-29 17:46:29,132 - INFO - Succès: Response(data={'edit_history_tweet_ids': [''], 'id': '2127096874192486734', 'text': '🏛 La #maire de Cayeux-En-Santerre (Somme) est Hélène ATTAGNANT (56 ans) #MairesdeFrance 🇫🇷'}, includes={}, errors=[], meta={})
+2026-11-29 17:46:29,134 - INFO - === Fin ===
