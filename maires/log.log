@@ -1,14 +1,3 @@
-2026-11-26 11:46:34,940 - INFO - Fichier historique: /home/runner/work/Bots/Bots/maires/tweeted_maires.txt
-2026-11-26 11:46:35,008 - INFO - Historique chargé: 1917 maires déjà tweetés
-2026-11-26 11:46:35,025 - INFO - Nombre de maires actifs uniques: 34637
-2026-11-26 11:46:35,025 - INFO - Nombre de maires déjà tweetés: 1917
-2026-11-26 11:46:35,026 - INFO - Sélectionné: 85031 - Anne BIZON (nouveau maire)
-2026-11-26 11:46:35,028 - INFO - Tweet: 🏛 La #maire de Le Boupère (Vendée) est Anne BIZON (56 ans) #MairesdeFrance 🇫🇷
-2026-11-26 11:46:35,310 - INFO - Sauvegarde effectuée: 85031 - Anne BIZON
-2026-11-26 11:46:35,310 - INFO - Succès: Response(data={'edit_history_tweet_ids': [''], 'id': '2125919139298672928', 'text': '🏛 La #maire de Le Boupère (Vendée) est Anne BIZON (56 ans) #MairesdeFrance 🇫🇷'}, includes={}, errors=[], meta={})
-2026-11-26 11:46:35,312 - INFO - === Fin ===
-2026-11-26 17:46:28,360 - INFO - === Démarrage Maires ===
-2026-11-26 17:46:28,360 - INFO - WORKING_DIR: /home/runner/work/Bots/Bots/maires
 2026-11-26 17:46:28,360 - INFO - Fichier historique: /home/runner/work/Bots/Bots/maires/tweeted_maires.txt
 2026-11-26 17:46:28,449 - INFO - Historique chargé: 1918 maires déjà tweetés
 2026-11-26 17:46:28,471 - INFO - Nombre de maires actifs uniques: 34637
@@ -106,3 +95,14 @@
 2026-11-30 17:46:34,723 - INFO - Sauvegarde effectuée: 63471 - Jean-Jacques GRZYBOWSKI
 2026-11-30 17:46:34,723 - INFO - Succès: Response(data={'edit_history_tweet_ids': [''], 'id': '2127459285533913354', 'text': '🏛 Le #maire de Youx (Puy-de-Dôme) est Jean-Jacques GRZYBOWSKI (63 ans) #MairesdeFrance 🇫🇷'}, includes={}, errors=[], meta={})
 2026-11-30 17:46:34,726 - INFO - === Fin ===
+2026-12-01 11:46:30,613 - INFO - === Démarrage Maires ===
+2026-12-01 11:46:30,613 - INFO - WORKING_DIR: /home/runner/work/Bots/Bots/maires
+2026-12-01 11:46:30,613 - INFO - Fichier historique: /home/runner/work/Bots/Bots/maires/tweeted_maires.txt
+2026-12-01 11:46:30,697 - INFO - Historique chargé: 1927 maires déjà tweetés
+2026-12-01 11:46:30,720 - INFO - Nombre de maires actifs uniques: 34637
+2026-12-01 11:46:30,720 - INFO - Nombre de maires déjà tweetés: 1927
+2026-12-01 11:46:30,721 - INFO - Sélectionné: 76332 - Patricia TETELIN (nouveau maire)
+2026-12-01 11:46:30,723 - INFO - Tweet: 🏛 La #maire de Grumesnil (Seine-Maritime) est Patricia TETELIN (65 ans) #MairesdeFrance 🇫🇷
+2026-12-01 11:46:31,010 - INFO - Sauvegarde effectuée: 76332 - Patricia TETELIN
+2026-12-01 11:46:31,010 - INFO - Succès: Response(data={'edit_history_tweet_ids': [''], 'id': '2127731060800942143', 'text': '🏛 La #maire de Grumesnil (Seine-Maritime) est Patricia TETELIN (65 ans) #MairesdeFrance 🇫🇷'}, includes={}, errors=[], meta={})
+2026-12-01 11:46:31,013 - INFO - === Fin ===
