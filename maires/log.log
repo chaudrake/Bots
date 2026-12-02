@@ -1,14 +1,3 @@
-2026-11-27 17:46:30,519 - INFO - Fichier historique: /home/runner/work/Bots/Bots/maires/tweeted_maires.txt
-2026-11-27 17:46:30,591 - INFO - Historique chargé: 1920 maires déjà tweetés
-2026-11-27 17:46:30,607 - INFO - Nombre de maires actifs uniques: 34637
-2026-11-27 17:46:30,607 - INFO - Nombre de maires déjà tweetés: 1920
-2026-11-27 17:46:30,608 - INFO - Sélectionné: 27410 - Hervé GILLES (nouveau maire)
-2026-11-27 17:46:30,610 - INFO - Tweet: 🏛 Le #maire de Miserey (Eure) est Hervé GILLES (67 ans) #MairesdeFrance 🇫🇷
-2026-11-27 17:46:30,918 - INFO - Sauvegarde effectuée: 27410 - Hervé GILLES
-2026-11-27 17:46:30,918 - INFO - Succès: Response(data={'edit_history_tweet_ids': [''], 'id': '2126372105956577586', 'text': '🏛 Le #maire de Miserey (Eure) est Hervé GILLES (67 ans) #MairesdeFrance 🇫🇷'}, includes={}, errors=[], meta={})
-2026-11-27 17:46:30,920 - INFO - === Fin ===
-2026-11-28 11:46:30,616 - INFO - === Démarrage Maires ===
-2026-11-28 11:46:30,616 - INFO - WORKING_DIR: /home/runner/work/Bots/Bots/maires
 2026-11-28 11:46:30,616 - INFO - Fichier historique: /home/runner/work/Bots/Bots/maires/tweeted_maires.txt
 2026-11-28 11:46:30,711 - INFO - Historique chargé: 1921 maires déjà tweetés
 2026-11-28 11:46:30,733 - INFO - Nombre de maires actifs uniques: 34637
@@ -106,3 +95,14 @@
 2026-12-02 11:46:27,569 - INFO - Sauvegarde effectuée: 27568 - Max RONGRAIS
 2026-12-02 11:46:27,569 - INFO - Succès: Response(data={'edit_history_tweet_ids': [''], 'id': '2128093434216935696', 'text': '🏛 Le #maire de Sainte-Marthe (Eure) est Max RONGRAIS (67 ans) #MairesdeFrance 🇫🇷'}, includes={}, errors=[], meta={})
 2026-12-02 11:46:27,571 - INFO - === Fin ===
+2026-12-02 17:46:32,275 - INFO - === Démarrage Maires ===
+2026-12-02 17:46:32,275 - INFO - WORKING_DIR: /home/runner/work/Bots/Bots/maires
+2026-12-02 17:46:32,276 - INFO - Fichier historique: /home/runner/work/Bots/Bots/maires/tweeted_maires.txt
+2026-12-02 17:46:32,363 - INFO - Historique chargé: 1930 maires déjà tweetés
+2026-12-02 17:46:32,384 - INFO - Nombre de maires actifs uniques: 34637
+2026-12-02 17:46:32,384 - INFO - Nombre de maires déjà tweetés: 1930
+2026-12-02 17:46:32,385 - INFO - Sélectionné: 85213 - Clément PLAULT (nouveau maire)
+2026-12-02 17:46:32,387 - INFO - Tweet: 🏛 Le #maire de Rives De L'Yon (Vendée) est Clément PLAULT (48 ans) #MairesdeFrance 🇫🇷
+2026-12-02 17:46:32,602 - INFO - Sauvegarde effectuée: 85213 - Clément PLAULT
+2026-12-02 17:46:32,602 - INFO - Succès: Response(data={'edit_history_tweet_ids': [''], 'id': '2128184052356378991', 'text': "🏛 Le #maire de Rives De L'Yon (Vendée) est Clément PLAULT (48 ans) #MairesdeFrance 🇫🇷"}, includes={}, errors=[], meta={})
+2026-12-02 17:46:32,604 - INFO - === Fin ===
