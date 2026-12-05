@@ -1,14 +1,3 @@
-2026-11-30 17:46:34,367 - INFO - Fichier historique: /home/runner/work/Bots/Bots/maires/tweeted_maires.txt
-2026-11-30 17:46:34,460 - INFO - Historique chargé: 1926 maires déjà tweetés
-2026-11-30 17:46:34,485 - INFO - Nombre de maires actifs uniques: 34637
-2026-11-30 17:46:34,485 - INFO - Nombre de maires déjà tweetés: 1926
-2026-11-30 17:46:34,487 - INFO - Sélectionné: 63471 - Jean-Jacques GRZYBOWSKI (nouveau maire)
-2026-11-30 17:46:34,489 - INFO - Tweet: 🏛 Le #maire de Youx (Puy-de-Dôme) est Jean-Jacques GRZYBOWSKI (63 ans) #MairesdeFrance 🇫🇷
-2026-11-30 17:46:34,723 - INFO - Sauvegarde effectuée: 63471 - Jean-Jacques GRZYBOWSKI
-2026-11-30 17:46:34,723 - INFO - Succès: Response(data={'edit_history_tweet_ids': [''], 'id': '2127459285533913354', 'text': '🏛 Le #maire de Youx (Puy-de-Dôme) est Jean-Jacques GRZYBOWSKI (63 ans) #MairesdeFrance 🇫🇷'}, includes={}, errors=[], meta={})
-2026-11-30 17:46:34,726 - INFO - === Fin ===
-2026-12-01 11:46:30,613 - INFO - === Démarrage Maires ===
-2026-12-01 11:46:30,613 - INFO - WORKING_DIR: /home/runner/work/Bots/Bots/maires
 2026-12-01 11:46:30,613 - INFO - Fichier historique: /home/runner/work/Bots/Bots/maires/tweeted_maires.txt
 2026-12-01 11:46:30,697 - INFO - Historique chargé: 1927 maires déjà tweetés
 2026-12-01 11:46:30,720 - INFO - Nombre de maires actifs uniques: 34637
@@ -106,3 +95,14 @@
 2026-12-05 11:46:27,864 - INFO - Sauvegarde effectuée: 16041 - Jean-Claude CHEVALIER
 2026-12-05 11:46:27,864 - INFO - Succès: Response(data={'edit_history_tweet_ids': [''], 'id': '2129180599084560463', 'text': '🏛 Le #maire de Bessac (Charente) est Jean-Claude CHEVALIER (69 ans) #MairesdeFrance 🇫🇷'}, includes={}, errors=[], meta={})
 2026-12-05 11:46:27,866 - INFO - === Fin ===
+2026-12-05 17:46:32,174 - INFO - === Démarrage Maires ===
+2026-12-05 17:46:32,174 - INFO - WORKING_DIR: /home/runner/work/Bots/Bots/maires
+2026-12-05 17:46:32,174 - INFO - Fichier historique: /home/runner/work/Bots/Bots/maires/tweeted_maires.txt
+2026-12-05 17:46:32,264 - INFO - Historique chargé: 1935 maires déjà tweetés
+2026-12-05 17:46:32,288 - INFO - Nombre de maires actifs uniques: 34637
+2026-12-05 17:46:32,288 - INFO - Nombre de maires déjà tweetés: 1935
+2026-12-05 17:46:32,290 - INFO - Sélectionné: 31452 - Alain POUTEAU (nouveau maire)
+2026-12-05 17:46:32,292 - INFO - Tweet: 🏛 Le #maire de Rieucazé (Haute-Garonne) est Alain POUTEAU (60 ans) #MairesdeFrance 🇫🇷
+2026-12-05 17:46:32,612 - INFO - Sauvegarde effectuée: 31452 - Alain POUTEAU
+2026-12-05 17:46:32,612 - INFO - Succès: Response(data={'edit_history_tweet_ids': [''], 'id': '2129271215940325414', 'text': '🏛 Le #maire de Rieucazé (Haute-Garonne) est Alain POUTEAU (60 ans) #MairesdeFrance 🇫🇷'}, includes={}, errors=[], meta={})
+2026-12-05 17:46:32,614 - INFO - === Fin ===
