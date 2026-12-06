@@ -1,14 +1,3 @@
-2026-12-01 11:46:30,613 - INFO - Fichier historique: /home/runner/work/Bots/Bots/maires/tweeted_maires.txt
-2026-12-01 11:46:30,697 - INFO - Historique chargé: 1927 maires déjà tweetés
-2026-12-01 11:46:30,720 - INFO - Nombre de maires actifs uniques: 34637
-2026-12-01 11:46:30,720 - INFO - Nombre de maires déjà tweetés: 1927
-2026-12-01 11:46:30,721 - INFO - Sélectionné: 76332 - Patricia TETELIN (nouveau maire)
-2026-12-01 11:46:30,723 - INFO - Tweet: 🏛 La #maire de Grumesnil (Seine-Maritime) est Patricia TETELIN (65 ans) #MairesdeFrance 🇫🇷
-2026-12-01 11:46:31,010 - INFO - Sauvegarde effectuée: 76332 - Patricia TETELIN
-2026-12-01 11:46:31,010 - INFO - Succès: Response(data={'edit_history_tweet_ids': [''], 'id': '2127731060800942143', 'text': '🏛 La #maire de Grumesnil (Seine-Maritime) est Patricia TETELIN (65 ans) #MairesdeFrance 🇫🇷'}, includes={}, errors=[], meta={})
-2026-12-01 11:46:31,013 - INFO - === Fin ===
-2026-12-01 17:46:33,167 - INFO - === Démarrage Maires ===
-2026-12-01 17:46:33,167 - INFO - WORKING_DIR: /home/runner/work/Bots/Bots/maires
 2026-12-01 17:46:33,167 - INFO - Fichier historique: /home/runner/work/Bots/Bots/maires/tweeted_maires.txt
 2026-12-01 17:46:33,245 - INFO - Historique chargé: 1928 maires déjà tweetés
 2026-12-01 17:46:33,269 - INFO - Nombre de maires actifs uniques: 34637
@@ -106,3 +95,14 @@
 2026-12-05 17:46:32,612 - INFO - Sauvegarde effectuée: 31452 - Alain POUTEAU
 2026-12-05 17:46:32,612 - INFO - Succès: Response(data={'edit_history_tweet_ids': [''], 'id': '2129271215940325414', 'text': '🏛 Le #maire de Rieucazé (Haute-Garonne) est Alain POUTEAU (60 ans) #MairesdeFrance 🇫🇷'}, includes={}, errors=[], meta={})
 2026-12-05 17:46:32,614 - INFO - === Fin ===
+2026-12-06 11:46:28,851 - INFO - === Démarrage Maires ===
+2026-12-06 11:46:28,851 - INFO - WORKING_DIR: /home/runner/work/Bots/Bots/maires
+2026-12-06 11:46:28,851 - INFO - Fichier historique: /home/runner/work/Bots/Bots/maires/tweeted_maires.txt
+2026-12-06 11:46:28,940 - INFO - Historique chargé: 1936 maires déjà tweetés
+2026-12-06 11:46:28,962 - INFO - Nombre de maires actifs uniques: 34637
+2026-12-06 11:46:28,962 - INFO - Nombre de maires déjà tweetés: 1936
+2026-12-06 11:46:28,963 - INFO - Sélectionné: 17346 - André BARATHIEU (nouveau maire)
+2026-12-06 11:46:28,965 - INFO - Tweet: 🏛 Le #maire de Saint-Hippolyte (Charente-Maritime) est André BARATHIEU (77 ans) #MairesdeFrance 🇫🇷
+2026-12-06 11:46:29,203 - INFO - Sauvegarde effectuée: 17346 - André BARATHIEU
+2026-12-06 11:46:29,203 - INFO - Succès: Response(data={'edit_history_tweet_ids': [''], 'id': '2129542992558006658', 'text': '🏛 Le #maire de Saint-Hippolyte (Charente-Maritime) est André BARATHIEU (77 ans) #MairesdeFrance 🇫🇷'}, includes={}, errors=[], meta={})
+2026-12-06 11:46:29,206 - INFO - === Fin ===
