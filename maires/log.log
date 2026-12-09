@@ -1,14 +1,3 @@
-2026-12-04 17:46:32,948 - INFO - Fichier historique: /home/runner/work/Bots/Bots/maires/tweeted_maires.txt
-2026-12-04 17:46:33,041 - INFO - Historique chargé: 1934 maires déjà tweetés
-2026-12-04 17:46:33,070 - INFO - Nombre de maires actifs uniques: 34637
-2026-12-04 17:46:33,070 - INFO - Nombre de maires déjà tweetés: 1934
-2026-12-04 17:46:33,071 - INFO - Changement détecté: 77150 (Frédéric BESNARD → Lionel PHILIPPE)
-2026-12-04 17:46:33,074 - INFO - Tweet: 🏛 Le #maire de Cuisy (Seine-et-Marne) est Lionel PHILIPPE (50 ans) #MairesdeFrance 🇫🇷
-2026-12-04 17:46:33,367 - INFO - Sauvegarde effectuée: 77150 - Lionel PHILIPPE
-2026-12-04 17:46:33,367 - INFO - Succès: Response(data={'edit_history_tweet_ids': [''], 'id': '2128908831329751336', 'text': '🏛 Le #maire de Cuisy (Seine-et-Marne) est Lionel PHILIPPE (50 ans) #MairesdeFrance 🇫🇷'}, includes={}, errors=[], meta={})
-2026-12-04 17:46:33,369 - INFO - === Fin ===
-2026-12-05 11:46:27,530 - INFO - === Démarrage Maires ===
-2026-12-05 11:46:27,530 - INFO - WORKING_DIR: /home/runner/work/Bots/Bots/maires
 2026-12-05 11:46:27,530 - INFO - Fichier historique: /home/runner/work/Bots/Bots/maires/tweeted_maires.txt
 2026-12-05 11:46:27,604 - INFO - Historique chargé: 1934 maires déjà tweetés
 2026-12-05 11:46:27,624 - INFO - Nombre de maires actifs uniques: 34637
@@ -106,3 +95,14 @@
 2026-12-09 11:46:33,008 - INFO - Sauvegarde effectuée: 38329 - Marie-Noelle LOIRE
 2026-12-09 11:46:33,008 - INFO - Succès: Response(data={'edit_history_tweet_ids': [''], 'id': '2130630172160499750', 'text': '🏛 La #maire de Quet-En-Beaumont (Isère) est Marie-Noelle LOIRE (69 ans) #MairesdeFrance 🇫🇷'}, includes={}, errors=[], meta={})
 2026-12-09 11:46:33,010 - INFO - === Fin ===
+2026-12-09 17:46:31,761 - INFO - === Démarrage Maires ===
+2026-12-09 17:46:31,761 - INFO - WORKING_DIR: /home/runner/work/Bots/Bots/maires
+2026-12-09 17:46:31,761 - INFO - Fichier historique: /home/runner/work/Bots/Bots/maires/tweeted_maires.txt
+2026-12-09 17:46:31,850 - INFO - Historique chargé: 1943 maires déjà tweetés
+2026-12-09 17:46:31,877 - INFO - Nombre de maires actifs uniques: 34637
+2026-12-09 17:46:31,877 - INFO - Nombre de maires déjà tweetés: 1943
+2026-12-09 17:46:31,878 - INFO - Sélectionné: 35214 - Laurent LEGENDRE (nouveau maire)
+2026-12-09 17:46:31,881 - INFO - Tweet: 🏛 Le #maire de Parcé (Ille-et-Vilaine) est Laurent LEGENDRE (60 ans) #MairesdeFrance 🇫🇷
+2026-12-09 17:46:32,127 - INFO - Sauvegarde effectuée: 35214 - Laurent LEGENDRE
+2026-12-09 17:46:32,127 - INFO - Succès: Response(data={'edit_history_tweet_ids': [''], 'id': '2130720765385306315', 'text': '🏛 Le #maire de Parcé (Ille-et-Vilaine) est Laurent LEGENDRE (60 ans) #MairesdeFrance 🇫🇷'}, includes={}, errors=[], meta={})
+2026-12-09 17:46:32,129 - INFO - === Fin ===
