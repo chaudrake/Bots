@@ -1,14 +1,3 @@
-2026-12-05 11:46:27,530 - INFO - Fichier historique: /home/runner/work/Bots/Bots/maires/tweeted_maires.txt
-2026-12-05 11:46:27,604 - INFO - Historique chargé: 1934 maires déjà tweetés
-2026-12-05 11:46:27,624 - INFO - Nombre de maires actifs uniques: 34637
-2026-12-05 11:46:27,624 - INFO - Nombre de maires déjà tweetés: 1934
-2026-12-05 11:46:27,625 - INFO - Sélectionné: 16041 - Jean-Claude CHEVALIER (nouveau maire)
-2026-12-05 11:46:27,627 - INFO - Tweet: 🏛 Le #maire de Bessac (Charente) est Jean-Claude CHEVALIER (69 ans) #MairesdeFrance 🇫🇷
-2026-12-05 11:46:27,864 - INFO - Sauvegarde effectuée: 16041 - Jean-Claude CHEVALIER
-2026-12-05 11:46:27,864 - INFO - Succès: Response(data={'edit_history_tweet_ids': [''], 'id': '2129180599084560463', 'text': '🏛 Le #maire de Bessac (Charente) est Jean-Claude CHEVALIER (69 ans) #MairesdeFrance 🇫🇷'}, includes={}, errors=[], meta={})
-2026-12-05 11:46:27,866 - INFO - === Fin ===
-2026-12-05 17:46:32,174 - INFO - === Démarrage Maires ===
-2026-12-05 17:46:32,174 - INFO - WORKING_DIR: /home/runner/work/Bots/Bots/maires
 2026-12-05 17:46:32,174 - INFO - Fichier historique: /home/runner/work/Bots/Bots/maires/tweeted_maires.txt
 2026-12-05 17:46:32,264 - INFO - Historique chargé: 1935 maires déjà tweetés
 2026-12-05 17:46:32,288 - INFO - Nombre de maires actifs uniques: 34637
@@ -106,3 +95,13 @@
 2026-12-09 17:46:32,127 - INFO - Sauvegarde effectuée: 35214 - Laurent LEGENDRE
 2026-12-09 17:46:32,127 - INFO - Succès: Response(data={'edit_history_tweet_ids': [''], 'id': '2130720765385306315', 'text': '🏛 Le #maire de Parcé (Ille-et-Vilaine) est Laurent LEGENDRE (60 ans) #MairesdeFrance 🇫🇷'}, includes={}, errors=[], meta={})
 2026-12-09 17:46:32,129 - INFO - === Fin ===
+2026-12-10 11:46:30,285 - INFO - === Démarrage Maires ===
+2026-12-10 11:46:30,285 - INFO - WORKING_DIR: /home/runner/work/Bots/Bots/maires
+2026-12-10 11:46:30,286 - INFO - Fichier historique: /home/runner/work/Bots/Bots/maires/tweeted_maires.txt
+2026-12-10 11:46:30,354 - INFO - Historique chargé: 1944 maires déjà tweetés
+2026-12-10 11:46:30,371 - INFO - Nombre de maires actifs uniques: 34637
+2026-12-10 11:46:30,371 - INFO - Nombre de maires déjà tweetés: 1944
+2026-12-10 11:46:30,372 - INFO - Sélectionné: 85292 - Sophie BERGER (nouveau maire)
+2026-12-10 11:46:30,374 - INFO - Tweet: 🏛 La #maire de Rives-Du-Fougerais (Vendée) est Sophie BERGER (48 ans) #MairesdeFrance 🇫🇷
+2026-12-10 11:46:30,402 - INFO - Erreur: 403 Forbidden
+2026-12-10 11:46:30,404 - INFO - === Fin ===
