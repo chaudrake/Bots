@@ -1,14 +1,3 @@
-2026-12-07 11:46:32,268 - INFO - WORKING_DIR: /home/runner/work/Bots/Bots/maires
-2026-12-07 11:46:32,268 - INFO - Fichier historique: /home/runner/work/Bots/Bots/maires/tweeted_maires.txt
-2026-12-07 11:46:32,339 - INFO - Historique chargé: 1938 maires déjà tweetés
-2026-12-07 11:46:32,357 - INFO - Nombre de maires actifs uniques: 34637
-2026-12-07 11:46:32,357 - INFO - Nombre de maires déjà tweetés: 1938
-2026-12-07 11:46:32,358 - INFO - Sélectionné: 74315 - Erick MAGLI (nouveau maire)
-2026-12-07 11:46:32,360 - INFO - Tweet: 🏛 Le #maire de Yvoire (Haute-Savoie) est Erick MAGLI (64 ans) #MairesdeFrance 🇫🇷
-2026-12-07 11:46:32,617 - INFO - Sauvegarde effectuée: 74315 - Erick MAGLI
-2026-12-07 11:46:32,617 - INFO - Succès: Response(data={'edit_history_tweet_ids': [''], 'id': '2129905394739007637', 'text': '🏛 Le #maire de Yvoire (Haute-Savoie) est Erick MAGLI (64 ans) #MairesdeFrance 🇫🇷'}, includes={}, errors=[], meta={})
-2026-12-07 11:46:32,619 - INFO - === Fin ===
-2026-12-07 17:46:29,337 - INFO - === Démarrage Maires ===
 2026-12-07 17:46:29,337 - INFO - WORKING_DIR: /home/runner/work/Bots/Bots/maires
 2026-12-07 17:46:29,338 - INFO - Fichier historique: /home/runner/work/Bots/Bots/maires/tweeted_maires.txt
 2026-12-07 17:46:29,424 - INFO - Historique chargé: 1939 maires déjà tweetés
@@ -106,3 +95,14 @@
 2026-12-11 17:46:32,870 - INFO - Sauvegarde effectuée: 2B337 - Christian MORACCHINI
 2026-12-11 17:46:32,870 - INFO - Succès: Response(data={'edit_history_tweet_ids': [''], 'id': '2131445544241267083', 'text': '🏛 Le #maire de Valle-Di-Rostino (Corse) est Christian MORACCHINI (58 ans) #MairesdeFrance 🇫🇷'}, includes={}, errors=[], meta={})
 2026-12-11 17:46:32,872 - INFO - === Fin ===
+2026-12-12 11:46:32,798 - INFO - === Démarrage Maires ===
+2026-12-12 11:46:32,798 - INFO - WORKING_DIR: /home/runner/work/Bots/Bots/maires
+2026-12-12 11:46:32,798 - INFO - Fichier historique: /home/runner/work/Bots/Bots/maires/tweeted_maires.txt
+2026-12-12 11:46:32,880 - INFO - Historique chargé: 1947 maires déjà tweetés
+2026-12-12 11:46:32,900 - INFO - Nombre de maires actifs uniques: 34637
+2026-12-12 11:46:32,900 - INFO - Nombre de maires déjà tweetés: 1947
+2026-12-12 11:46:32,901 - INFO - Sélectionné: 80352 - Alain DOMART (nouveau maire)
+2026-12-12 11:46:32,903 - INFO - Tweet: 🏛 Le #maire de Frémontiers (Somme) est Alain DOMART (66 ans) #MairesdeFrance 🇫🇷
+2026-12-12 11:46:33,221 - INFO - Sauvegarde effectuée: 80352 - Alain DOMART
+2026-12-12 11:46:33,221 - INFO - Succès: Response(data={'edit_history_tweet_ids': [''], 'id': '2131717336570658916', 'text': '🏛 Le #maire de Frémontiers (Somme) est Alain DOMART (66 ans) #MairesdeFrance 🇫🇷'}, includes={}, errors=[], meta={})
+2026-12-12 11:46:33,223 - INFO - === Fin ===
