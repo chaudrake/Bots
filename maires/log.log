@@ -1,14 +1,3 @@
-2026-12-11 11:46:30,251 - INFO - === Démarrage Maires ===
-2026-12-11 11:46:30,251 - INFO - WORKING_DIR: /home/runner/work/Bots/Bots/maires
-2026-12-11 11:46:30,251 - INFO - Fichier historique: /home/runner/work/Bots/Bots/maires/tweeted_maires.txt
-2026-12-11 11:46:30,336 - INFO - Historique chargé: 1945 maires déjà tweetés
-2026-12-11 11:46:30,360 - INFO - Nombre de maires actifs uniques: 34637
-2026-12-11 11:46:30,360 - INFO - Nombre de maires déjà tweetés: 1945
-2026-12-11 11:46:30,361 - INFO - Sélectionné: 38479 - Jean-Paul TOURNIER-FILLON (nouveau maire)
-2026-12-11 11:46:30,363 - INFO - Tweet: 🏛 Le #maire de Porte-Des-Bonnevaux (Isère) est Jean-Paul TOURNIER-FILLON (72 ans) #MairesdeFrance 🇫🇷
-2026-12-11 11:46:30,616 - INFO - Sauvegarde effectuée: 38479 - Jean-Paul TOURNIER-FILLON
-2026-12-11 11:46:30,616 - INFO - Succès: Response(data={'edit_history_tweet_ids': [''], 'id': '2131354937817002040', 'text': '🏛 Le #maire de Porte-Des-Bonnevaux (Isère) est Jean-Paul TOURNIER-FILLON (72 ans) #MairesdeFrance 🇫🇷'}, includes={}, errors=[], meta={})
-2026-12-11 11:46:30,618 - INFO - === Fin ===
 2026-12-11 17:46:32,478 - INFO - === Démarrage Maires ===
 2026-12-11 17:46:32,478 - INFO - WORKING_DIR: /home/runner/work/Bots/Bots/maires
 2026-12-11 17:46:32,478 - INFO - Fichier historique: /home/runner/work/Bots/Bots/maires/tweeted_maires.txt
@@ -106,3 +95,14 @@
 2026-12-15 17:46:29,817 - INFO - Sauvegarde effectuée: 54387 - Jean Vincent FLORENTIN
 2026-12-15 17:46:29,818 - INFO - Succès: Response(data={'edit_history_tweet_ids': [''], 'id': '2132895082852556801', 'text': '🏛 Le #maire de Morville-Sur-Seille (Meurthe-et-Moselle) est Jean Vincent FLORENTIN (59 ans) #MairesdeFrance 🇫🇷'}, includes={}, errors=[], meta={})
 2026-12-15 17:46:29,820 - INFO - === Fin ===
+2026-12-16 11:46:29,868 - INFO - === Démarrage Maires ===
+2026-12-16 11:46:29,868 - INFO - WORKING_DIR: /home/runner/work/Bots/Bots/maires
+2026-12-16 11:46:29,868 - INFO - Fichier historique: /home/runner/work/Bots/Bots/maires/tweeted_maires.txt
+2026-12-16 11:46:29,958 - INFO - Historique chargé: 1952 maires déjà tweetés
+2026-12-16 11:46:29,979 - INFO - Nombre de maires actifs uniques: 34637
+2026-12-16 11:46:29,980 - INFO - Nombre de maires déjà tweetés: 1952
+2026-12-16 11:46:29,981 - INFO - Sélectionné: 85184 - Catherine MASSON SOULARD (nouveau maire)
+2026-12-16 11:46:29,983 - INFO - Tweet: 🏛 La #maire de Puy-De-Serre (Vendée) est Catherine MASSON SOULARD (59 ans) #MairesdeFrance 🇫🇷
+2026-12-16 11:46:30,247 - INFO - Sauvegarde effectuée: 85184 - Catherine MASSON SOULARD
+2026-12-16 11:46:30,247 - INFO - Succès: Response(data={'edit_history_tweet_ids': [''], 'id': '2133166875609645160', 'text': '🏛 La #maire de Puy-De-Serre (Vendée) est Catherine MASSON SOULARD (59 ans) #MairesdeFrance 🇫🇷'}, includes={}, errors=[], meta={})
+2026-12-16 11:46:30,249 - INFO - === Fin ===
