@@ -1,14 +1,3 @@
-2026-12-12 11:46:32,798 - INFO - === Démarrage Maires ===
-2026-12-12 11:46:32,798 - INFO - WORKING_DIR: /home/runner/work/Bots/Bots/maires
-2026-12-12 11:46:32,798 - INFO - Fichier historique: /home/runner/work/Bots/Bots/maires/tweeted_maires.txt
-2026-12-12 11:46:32,880 - INFO - Historique chargé: 1947 maires déjà tweetés
-2026-12-12 11:46:32,900 - INFO - Nombre de maires actifs uniques: 34637
-2026-12-12 11:46:32,900 - INFO - Nombre de maires déjà tweetés: 1947
-2026-12-12 11:46:32,901 - INFO - Sélectionné: 80352 - Alain DOMART (nouveau maire)
-2026-12-12 11:46:32,903 - INFO - Tweet: 🏛 Le #maire de Frémontiers (Somme) est Alain DOMART (66 ans) #MairesdeFrance 🇫🇷
-2026-12-12 11:46:33,221 - INFO - Sauvegarde effectuée: 80352 - Alain DOMART
-2026-12-12 11:46:33,221 - INFO - Succès: Response(data={'edit_history_tweet_ids': [''], 'id': '2131717336570658916', 'text': '🏛 Le #maire de Frémontiers (Somme) est Alain DOMART (66 ans) #MairesdeFrance 🇫🇷'}, includes={}, errors=[], meta={})
-2026-12-12 11:46:33,223 - INFO - === Fin ===
 2026-12-12 17:46:29,752 - INFO - === Démarrage Maires ===
 2026-12-12 17:46:29,752 - INFO - WORKING_DIR: /home/runner/work/Bots/Bots/maires
 2026-12-12 17:46:29,752 - INFO - Fichier historique: /home/runner/work/Bots/Bots/maires/tweeted_maires.txt
@@ -106,3 +95,14 @@
 2026-12-16 17:46:32,229 - INFO - Sauvegarde effectuée: 22195 - Gilbert LE BRIAND
 2026-12-16 17:46:32,229 - INFO - Succès: Response(data={'edit_history_tweet_ids': [''], 'id': '2133257480931307709', 'text': "🏛 Le #maire de Pleubian (Côtes-d'Armor) est Gilbert LE BRIAND (62 ans) #MairesdeFrance 🇫🇷"}, includes={}, errors=[], meta={})
 2026-12-16 17:46:32,231 - INFO - === Fin ===
+2026-12-17 11:46:25,274 - INFO - === Démarrage Maires ===
+2026-12-17 11:46:25,274 - INFO - WORKING_DIR: /home/runner/work/Bots/Bots/maires
+2026-12-17 11:46:25,274 - INFO - Fichier historique: /home/runner/work/Bots/Bots/maires/tweeted_maires.txt
+2026-12-17 11:46:25,348 - INFO - Historique chargé: 1954 maires déjà tweetés
+2026-12-17 11:46:25,364 - INFO - Nombre de maires actifs uniques: 34637
+2026-12-17 11:46:25,365 - INFO - Nombre de maires déjà tweetés: 1954
+2026-12-17 11:46:25,366 - INFO - Sélectionné: 81165 - Sylvie GRAVIER (nouveau maire)
+2026-12-17 11:46:25,367 - INFO - Tweet: 🏛 La #maire de Milhars (Tarn) est Sylvie GRAVIER (69 ans) #MairesdeFrance 🇫🇷
+2026-12-17 11:46:25,633 - INFO - Sauvegarde effectuée: 81165 - Sylvie GRAVIER
+2026-12-17 11:46:25,633 - INFO - Succès: Response(data={'edit_history_tweet_ids': [''], 'id': '2133529244114329970', 'text': '🏛 La #maire de Milhars (Tarn) est Sylvie GRAVIER (69 ans) #MairesdeFrance 🇫🇷'}, includes={}, errors=[], meta={})
+2026-12-17 11:46:25,634 - INFO - === Fin ===
