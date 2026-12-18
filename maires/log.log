@@ -1,14 +1,3 @@
-2026-12-13 11:46:33,310 - INFO - === Démarrage Maires ===
-2026-12-13 11:46:33,310 - INFO - WORKING_DIR: /home/runner/work/Bots/Bots/maires
-2026-12-13 11:46:33,310 - INFO - Fichier historique: /home/runner/work/Bots/Bots/maires/tweeted_maires.txt
-2026-12-13 11:46:33,378 - INFO - Historique chargé: 1949 maires déjà tweetés
-2026-12-13 11:46:33,395 - INFO - Nombre de maires actifs uniques: 34637
-2026-12-13 11:46:33,395 - INFO - Nombre de maires déjà tweetés: 1949
-2026-12-13 11:46:33,396 - INFO - Sélectionné: 97211 - Jean-Louis MARIE-LOUISE (nouveau maire)
-2026-12-13 11:46:33,398 - INFO - Tweet: 🏛 Le #maire de Grand'Rivière (Martinique) est Jean-Louis MARIE-LOUISE (57 ans) #MairesdeFrance 🇫🇷
-2026-12-13 11:46:33,611 - INFO - Sauvegarde effectuée: 97211 - Jean-Louis MARIE-LOUISE
-2026-12-13 11:46:33,612 - INFO - Succès: Response(data={'edit_history_tweet_ids': [''], 'id': '2132079726114345397', 'text': "🏛 Le #maire de Grand'Rivière (Martinique) est Jean-Louis MARIE-LOUISE (57 ans) #MairesdeFrance 🇫🇷"}, includes={}, errors=[], meta={})
-2026-12-13 11:46:33,614 - INFO - === Fin ===
 2026-12-13 17:46:31,368 - INFO - === Démarrage Maires ===
 2026-12-13 17:46:31,368 - INFO - WORKING_DIR: /home/runner/work/Bots/Bots/maires
 2026-12-13 17:46:31,368 - INFO - Fichier historique: /home/runner/work/Bots/Bots/maires/tweeted_maires.txt
@@ -106,3 +95,14 @@
 2026-12-17 17:46:33,044 - INFO - Sauvegarde effectuée: 60474 - John MIETTON
 2026-12-17 17:46:33,044 - INFO - Succès: Response(data={'edit_history_tweet_ids': [''], 'id': '2133619872206659802', 'text': '🏛 Le #maire de Ognolles (Oise) est John MIETTON (51 ans) #MairesdeFrance 🇫🇷'}, includes={}, errors=[], meta={})
 2026-12-17 17:46:33,047 - INFO - === Fin ===
+2026-12-18 11:46:34,486 - INFO - === Démarrage Maires ===
+2026-12-18 11:46:34,487 - INFO - WORKING_DIR: /home/runner/work/Bots/Bots/maires
+2026-12-18 11:46:34,487 - INFO - Fichier historique: /home/runner/work/Bots/Bots/maires/tweeted_maires.txt
+2026-12-18 11:46:34,581 - INFO - Historique chargé: 1956 maires déjà tweetés
+2026-12-18 11:46:34,605 - INFO - Nombre de maires actifs uniques: 34637
+2026-12-18 11:46:34,605 - INFO - Nombre de maires déjà tweetés: 1956
+2026-12-18 11:46:34,606 - INFO - Sélectionné: 78565 - Benoît TIERS (nouveau maire)
+2026-12-18 11:46:34,608 - INFO - Tweet: 🏛 Le #maire de Saint-Martin-Des-Champs (Yvelines) est Benoît TIERS (63 ans) #MairesdeFrance 🇫🇷
+2026-12-18 11:46:34,843 - INFO - Sauvegarde effectuée: 78565 - Benoît TIERS
+2026-12-18 11:46:34,843 - INFO - Succès: Response(data={'edit_history_tweet_ids': [''], 'id': '2133891670634840562', 'text': '🏛 Le #maire de Saint-Martin-Des-Champs (Yvelines) est Benoît TIERS (63 ans) #MairesdeFrance 🇫🇷'}, includes={}, errors=[], meta={})
+2026-12-18 11:46:34,845 - INFO - === Fin ===
