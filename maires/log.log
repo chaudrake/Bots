@@ -1,14 +1,3 @@
-2026-12-15 11:46:28,148 - INFO - Fichier historique: /home/runner/work/Bots/Bots/maires/tweeted_maires.txt
-2026-12-15 11:46:28,206 - INFO - Historique chargé: 1951 maires déjà tweetés
-2026-12-15 11:46:28,219 - INFO - Nombre de maires actifs uniques: 34637
-2026-12-15 11:46:28,219 - INFO - Nombre de maires déjà tweetés: 1951
-2026-12-15 11:46:28,220 - INFO - Changement détecté: 32395 (Philippe BATTISTON → Jean-Baptiste LACAPERE)
-2026-12-15 11:46:28,221 - INFO - Tweet: 🏛 Le #maire de Sainte-Mère (Gers) est Jean-Baptiste LACAPERE (39 ans) #MairesdeFrance 🇫🇷
-2026-12-15 11:46:28,567 - INFO - Sauvegarde effectuée: 32395 - Jean-Baptiste LACAPERE
-2026-12-15 11:46:28,568 - INFO - Succès: Response(data={'edit_history_tweet_ids': [''], 'id': '2132804480760688977', 'text': '🏛 Le #maire de Sainte-Mère (Gers) est Jean-Baptiste LACAPERE (39 ans) #MairesdeFrance 🇫🇷'}, includes={}, errors=[], meta={})
-2026-12-15 11:46:28,569 - INFO - === Fin ===
-2026-12-15 17:46:29,444 - INFO - === Démarrage Maires ===
-2026-12-15 17:46:29,444 - INFO - WORKING_DIR: /home/runner/work/Bots/Bots/maires
 2026-12-15 17:46:29,444 - INFO - Fichier historique: /home/runner/work/Bots/Bots/maires/tweeted_maires.txt
 2026-12-15 17:46:29,537 - INFO - Historique chargé: 1951 maires déjà tweetés
 2026-12-15 17:46:29,563 - INFO - Nombre de maires actifs uniques: 34637
@@ -106,3 +95,14 @@
 2026-12-19 17:46:35,247 - INFO - Sauvegarde effectuée: 15073 - Pierre CHASSANG
 2026-12-19 17:46:35,247 - INFO - Succès: Response(data={'edit_history_tweet_ids': [''], 'id': '2134344657156890945', 'text': '🏛 Le #maire de Fridefont (Cantal) est Pierre CHASSANG (68 ans) #MairesdeFrance 🇫🇷'}, includes={}, errors=[], meta={})
 2026-12-19 17:46:35,249 - INFO - === Fin ===
+2026-12-20 11:46:33,663 - INFO - === Démarrage Maires ===
+2026-12-20 11:46:33,663 - INFO - WORKING_DIR: /home/runner/work/Bots/Bots/maires
+2026-12-20 11:46:33,663 - INFO - Fichier historique: /home/runner/work/Bots/Bots/maires/tweeted_maires.txt
+2026-12-20 11:46:33,737 - INFO - Historique chargé: 1960 maires déjà tweetés
+2026-12-20 11:46:33,758 - INFO - Nombre de maires actifs uniques: 34637
+2026-12-20 11:46:33,758 - INFO - Nombre de maires déjà tweetés: 1960
+2026-12-20 11:46:33,759 - INFO - Sélectionné: 08388 - Christophe PONCELET (nouveau maire)
+2026-12-20 11:46:33,762 - INFO - Tweet: 🏛 Le #maire de Saint-Marceau (Var) est Christophe PONCELET (61 ans) #MairesdeFrance 🇫🇷
+2026-12-20 11:46:33,995 - INFO - Sauvegarde effectuée: 08388 - Christophe PONCELET
+2026-12-20 11:46:33,995 - INFO - Succès: Response(data={'edit_history_tweet_ids': [''], 'id': '2134616442872234147', 'text': '🏛 Le #maire de Saint-Marceau (Var) est Christophe PONCELET (61 ans) #MairesdeFrance 🇫🇷'}, includes={}, errors=[], meta={})
+2026-12-20 11:46:33,997 - INFO - === Fin ===
