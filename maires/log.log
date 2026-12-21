@@ -1,14 +1,3 @@
-2026-12-16 17:46:31,899 - INFO - Fichier historique: /home/runner/work/Bots/Bots/maires/tweeted_maires.txt
-2026-12-16 17:46:31,990 - INFO - Historique chargé: 1953 maires déjà tweetés
-2026-12-16 17:46:32,013 - INFO - Nombre de maires actifs uniques: 34637
-2026-12-16 17:46:32,014 - INFO - Nombre de maires déjà tweetés: 1953
-2026-12-16 17:46:32,015 - INFO - Sélectionné: 22195 - Gilbert LE BRIAND (nouveau maire)
-2026-12-16 17:46:32,018 - INFO - Tweet: 🏛 Le #maire de Pleubian (Côtes-d'Armor) est Gilbert LE BRIAND (62 ans) #MairesdeFrance 🇫🇷
-2026-12-16 17:46:32,229 - INFO - Sauvegarde effectuée: 22195 - Gilbert LE BRIAND
-2026-12-16 17:46:32,229 - INFO - Succès: Response(data={'edit_history_tweet_ids': [''], 'id': '2133257480931307709', 'text': "🏛 Le #maire de Pleubian (Côtes-d'Armor) est Gilbert LE BRIAND (62 ans) #MairesdeFrance 🇫🇷"}, includes={}, errors=[], meta={})
-2026-12-16 17:46:32,231 - INFO - === Fin ===
-2026-12-17 11:46:25,274 - INFO - === Démarrage Maires ===
-2026-12-17 11:46:25,274 - INFO - WORKING_DIR: /home/runner/work/Bots/Bots/maires
 2026-12-17 11:46:25,274 - INFO - Fichier historique: /home/runner/work/Bots/Bots/maires/tweeted_maires.txt
 2026-12-17 11:46:25,348 - INFO - Historique chargé: 1954 maires déjà tweetés
 2026-12-17 11:46:25,364 - INFO - Nombre de maires actifs uniques: 34637
@@ -106,3 +95,14 @@
 2026-12-21 11:46:34,639 - INFO - Sauvegarde effectuée: 37165 - Natalie SENNEGON
 2026-12-21 11:46:34,639 - INFO - Succès: Response(data={'edit_history_tweet_ids': [''], 'id': '2134978833350611374', 'text': '🏛 La #maire de Neuil (Indre-et-Loire) est Natalie SENNEGON (70 ans) #MairesdeFrance 🇫🇷'}, includes={}, errors=[], meta={})
 2026-12-21 11:46:34,641 - INFO - === Fin ===
+2026-12-21 17:46:26,724 - INFO - === Démarrage Maires ===
+2026-12-21 17:46:26,725 - INFO - WORKING_DIR: /home/runner/work/Bots/Bots/maires
+2026-12-21 17:46:26,725 - INFO - Fichier historique: /home/runner/work/Bots/Bots/maires/tweeted_maires.txt
+2026-12-21 17:46:26,786 - INFO - Historique chargé: 1963 maires déjà tweetés
+2026-12-21 17:46:26,803 - INFO - Nombre de maires actifs uniques: 34637
+2026-12-21 17:46:26,803 - INFO - Nombre de maires déjà tweetés: 1963
+2026-12-21 17:46:26,804 - INFO - Sélectionné: 56219 - Maurice BRAUD (nouveau maire)
+2026-12-21 17:46:26,806 - INFO - Tweet: 🏛 Le #maire de Saint-Guyomard (Morbihan) est Maurice BRAUD (64 ans) #MairesdeFrance 🇫🇷
+2026-12-21 17:46:27,068 - INFO - Sauvegarde effectuée: 56219 - Maurice BRAUD
+2026-12-21 17:46:27,068 - INFO - Succès: Response(data={'edit_history_tweet_ids': [''], 'id': '2135069398620660080', 'text': '🏛 Le #maire de Saint-Guyomard (Morbihan) est Maurice BRAUD (64 ans) #MairesdeFrance 🇫🇷'}, includes={}, errors=[], meta={})
+2026-12-21 17:46:27,070 - INFO - === Fin ===
