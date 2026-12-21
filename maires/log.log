@@ -1,14 +1,3 @@
-2026-12-16 11:46:29,868 - INFO - Fichier historique: /home/runner/work/Bots/Bots/maires/tweeted_maires.txt
-2026-12-16 11:46:29,958 - INFO - Historique chargé: 1952 maires déjà tweetés
-2026-12-16 11:46:29,979 - INFO - Nombre de maires actifs uniques: 34637
-2026-12-16 11:46:29,980 - INFO - Nombre de maires déjà tweetés: 1952
-2026-12-16 11:46:29,981 - INFO - Sélectionné: 85184 - Catherine MASSON SOULARD (nouveau maire)
-2026-12-16 11:46:29,983 - INFO - Tweet: 🏛 La #maire de Puy-De-Serre (Vendée) est Catherine MASSON SOULARD (59 ans) #MairesdeFrance 🇫🇷
-2026-12-16 11:46:30,247 - INFO - Sauvegarde effectuée: 85184 - Catherine MASSON SOULARD
-2026-12-16 11:46:30,247 - INFO - Succès: Response(data={'edit_history_tweet_ids': [''], 'id': '2133166875609645160', 'text': '🏛 La #maire de Puy-De-Serre (Vendée) est Catherine MASSON SOULARD (59 ans) #MairesdeFrance 🇫🇷'}, includes={}, errors=[], meta={})
-2026-12-16 11:46:30,249 - INFO - === Fin ===
-2026-12-16 17:46:31,899 - INFO - === Démarrage Maires ===
-2026-12-16 17:46:31,899 - INFO - WORKING_DIR: /home/runner/work/Bots/Bots/maires
 2026-12-16 17:46:31,899 - INFO - Fichier historique: /home/runner/work/Bots/Bots/maires/tweeted_maires.txt
 2026-12-16 17:46:31,990 - INFO - Historique chargé: 1953 maires déjà tweetés
 2026-12-16 17:46:32,013 - INFO - Nombre de maires actifs uniques: 34637
@@ -106,3 +95,14 @@
 2026-12-20 17:46:33,916 - INFO - Sauvegarde effectuée: 67540 - Christine OTT-DOLLINGER
 2026-12-20 17:46:33,916 - INFO - Succès: Response(data={'edit_history_tweet_ids': [''], 'id': '2134707039393939753', 'text': '🏛 La #maire de Wintershouse (Bas-Rhin) est Christine OTT-DOLLINGER (48 ans) #MairesdeFrance 🇫🇷'}, includes={}, errors=[], meta={})
 2026-12-20 17:46:33,918 - INFO - === Fin ===
+2026-12-21 11:46:34,272 - INFO - === Démarrage Maires ===
+2026-12-21 11:46:34,273 - INFO - WORKING_DIR: /home/runner/work/Bots/Bots/maires
+2026-12-21 11:46:34,273 - INFO - Fichier historique: /home/runner/work/Bots/Bots/maires/tweeted_maires.txt
+2026-12-21 11:46:34,365 - INFO - Historique chargé: 1962 maires déjà tweetés
+2026-12-21 11:46:34,390 - INFO - Nombre de maires actifs uniques: 34637
+2026-12-21 11:46:34,390 - INFO - Nombre de maires déjà tweetés: 1962
+2026-12-21 11:46:34,392 - INFO - Sélectionné: 37165 - Natalie SENNEGON (nouveau maire)
+2026-12-21 11:46:34,394 - INFO - Tweet: 🏛 La #maire de Neuil (Indre-et-Loire) est Natalie SENNEGON (70 ans) #MairesdeFrance 🇫🇷
+2026-12-21 11:46:34,639 - INFO - Sauvegarde effectuée: 37165 - Natalie SENNEGON
+2026-12-21 11:46:34,639 - INFO - Succès: Response(data={'edit_history_tweet_ids': [''], 'id': '2134978833350611374', 'text': '🏛 La #maire de Neuil (Indre-et-Loire) est Natalie SENNEGON (70 ans) #MairesdeFrance 🇫🇷'}, includes={}, errors=[], meta={})
+2026-12-21 11:46:34,641 - INFO - === Fin ===
