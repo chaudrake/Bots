@@ -1,14 +1,3 @@
-2026-12-17 11:46:25,274 - INFO - Fichier historique: /home/runner/work/Bots/Bots/maires/tweeted_maires.txt
-2026-12-17 11:46:25,348 - INFO - Historique chargé: 1954 maires déjà tweetés
-2026-12-17 11:46:25,364 - INFO - Nombre de maires actifs uniques: 34637
-2026-12-17 11:46:25,365 - INFO - Nombre de maires déjà tweetés: 1954
-2026-12-17 11:46:25,366 - INFO - Sélectionné: 81165 - Sylvie GRAVIER (nouveau maire)
-2026-12-17 11:46:25,367 - INFO - Tweet: 🏛 La #maire de Milhars (Tarn) est Sylvie GRAVIER (69 ans) #MairesdeFrance 🇫🇷
-2026-12-17 11:46:25,633 - INFO - Sauvegarde effectuée: 81165 - Sylvie GRAVIER
-2026-12-17 11:46:25,633 - INFO - Succès: Response(data={'edit_history_tweet_ids': [''], 'id': '2133529244114329970', 'text': '🏛 La #maire de Milhars (Tarn) est Sylvie GRAVIER (69 ans) #MairesdeFrance 🇫🇷'}, includes={}, errors=[], meta={})
-2026-12-17 11:46:25,634 - INFO - === Fin ===
-2026-12-17 17:46:32,690 - INFO - === Démarrage Maires ===
-2026-12-17 17:46:32,690 - INFO - WORKING_DIR: /home/runner/work/Bots/Bots/maires
 2026-12-17 17:46:32,690 - INFO - Fichier historique: /home/runner/work/Bots/Bots/maires/tweeted_maires.txt
 2026-12-17 17:46:32,782 - INFO - Historique chargé: 1955 maires déjà tweetés
 2026-12-17 17:46:32,807 - INFO - Nombre de maires actifs uniques: 34637
@@ -106,3 +95,14 @@
 2026-12-21 17:46:27,068 - INFO - Sauvegarde effectuée: 56219 - Maurice BRAUD
 2026-12-21 17:46:27,068 - INFO - Succès: Response(data={'edit_history_tweet_ids': [''], 'id': '2135069398620660080', 'text': '🏛 Le #maire de Saint-Guyomard (Morbihan) est Maurice BRAUD (64 ans) #MairesdeFrance 🇫🇷'}, includes={}, errors=[], meta={})
 2026-12-21 17:46:27,070 - INFO - === Fin ===
+2026-12-22 11:46:32,677 - INFO - === Démarrage Maires ===
+2026-12-22 11:46:32,677 - INFO - WORKING_DIR: /home/runner/work/Bots/Bots/maires
+2026-12-22 11:46:32,678 - INFO - Fichier historique: /home/runner/work/Bots/Bots/maires/tweeted_maires.txt
+2026-12-22 11:46:32,750 - INFO - Historique chargé: 1964 maires déjà tweetés
+2026-12-22 11:46:32,769 - INFO - Nombre de maires actifs uniques: 34637
+2026-12-22 11:46:32,770 - INFO - Nombre de maires déjà tweetés: 1964
+2026-12-22 11:46:32,771 - INFO - Sélectionné: 35193 - Lionel HENRY (nouveau maire)
+2026-12-22 11:46:32,773 - INFO - Tweet: 🏛 Le #maire de Montreuil-Le-Gast (Ille-et-Vilaine) est Lionel HENRY (56 ans) #MairesdeFrance 🇫🇷
+2026-12-22 11:46:33,014 - INFO - Sauvegarde effectuée: 35193 - Lionel HENRY
+2026-12-22 11:46:33,014 - INFO - Succès: Response(data={'edit_history_tweet_ids': [''], 'id': '2135341214400389167', 'text': '🏛 Le #maire de Montreuil-Le-Gast (Ille-et-Vilaine) est Lionel HENRY (56 ans) #MairesdeFrance 🇫🇷'}, includes={}, errors=[], meta={})
+2026-12-22 11:46:33,016 - INFO - === Fin ===
