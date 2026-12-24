@@ -1,14 +1,3 @@
-2026-12-19 17:46:34,806 - INFO - Fichier historique: /home/runner/work/Bots/Bots/maires/tweeted_maires.txt
-2026-12-19 17:46:34,901 - INFO - Historique chargé: 1959 maires déjà tweetés
-2026-12-19 17:46:34,926 - INFO - Nombre de maires actifs uniques: 34637
-2026-12-19 17:46:34,926 - INFO - Nombre de maires déjà tweetés: 1959
-2026-12-19 17:46:34,928 - INFO - Sélectionné: 15073 - Pierre CHASSANG (nouveau maire)
-2026-12-19 17:46:34,930 - INFO - Tweet: 🏛 Le #maire de Fridefont (Cantal) est Pierre CHASSANG (68 ans) #MairesdeFrance 🇫🇷
-2026-12-19 17:46:35,247 - INFO - Sauvegarde effectuée: 15073 - Pierre CHASSANG
-2026-12-19 17:46:35,247 - INFO - Succès: Response(data={'edit_history_tweet_ids': [''], 'id': '2134344657156890945', 'text': '🏛 Le #maire de Fridefont (Cantal) est Pierre CHASSANG (68 ans) #MairesdeFrance 🇫🇷'}, includes={}, errors=[], meta={})
-2026-12-19 17:46:35,249 - INFO - === Fin ===
-2026-12-20 11:46:33,663 - INFO - === Démarrage Maires ===
-2026-12-20 11:46:33,663 - INFO - WORKING_DIR: /home/runner/work/Bots/Bots/maires
 2026-12-20 11:46:33,663 - INFO - Fichier historique: /home/runner/work/Bots/Bots/maires/tweeted_maires.txt
 2026-12-20 11:46:33,737 - INFO - Historique chargé: 1960 maires déjà tweetés
 2026-12-20 11:46:33,758 - INFO - Nombre de maires actifs uniques: 34637
@@ -106,3 +95,14 @@
 2026-12-24 11:46:33,197 - INFO - Sauvegarde effectuée: 37009 - Jocelyne DEFEINGS
 2026-12-24 11:46:33,197 - INFO - Succès: Response(data={'edit_history_tweet_ids': [''], 'id': '2136065990953738648', 'text': '🏛 La #maire de Autrèche (Indre-et-Loire) est Jocelyne DEFEINGS (73 ans) #MairesdeFrance 🇫🇷'}, includes={}, errors=[], meta={})
 2026-12-24 11:46:33,199 - INFO - === Fin ===
+2026-12-24 17:46:33,139 - INFO - === Démarrage Maires ===
+2026-12-24 17:46:33,139 - INFO - WORKING_DIR: /home/runner/work/Bots/Bots/maires
+2026-12-24 17:46:33,139 - INFO - Fichier historique: /home/runner/work/Bots/Bots/maires/tweeted_maires.txt
+2026-12-24 17:46:33,259 - INFO - Historique chargé: 1969 maires déjà tweetés
+2026-12-24 17:46:33,285 - INFO - Nombre de maires actifs uniques: 34637
+2026-12-24 17:46:33,285 - INFO - Nombre de maires déjà tweetés: 1969
+2026-12-24 17:46:33,287 - INFO - Sélectionné: 07154 - Thibault ROBERT (nouveau maire)
+2026-12-24 17:46:33,289 - INFO - Tweet: 🏛 Le #maire de Mazan-L'Abbaye (Saône-et-Loire) est Thibault ROBERT (40 ans) #MairesdeFrance 🇫🇷
+2026-12-24 17:46:33,527 - INFO - Sauvegarde effectuée: 07154 - Thibault ROBERT
+2026-12-24 17:46:33,527 - INFO - Succès: Response(data={'edit_history_tweet_ids': [''], 'id': '2136156589253898468', 'text': "🏛 Le #maire de Mazan-L'Abbaye (Saône-et-Loire) est Thibault ROBERT (40 ans) #MairesdeFrance 🇫🇷"}, includes={}, errors=[], meta={})
+2026-12-24 17:46:33,529 - INFO - === Fin ===
