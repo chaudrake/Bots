@@ -1,14 +1,3 @@
-2026-12-20 17:46:33,518 - INFO - Fichier historique: /home/runner/work/Bots/Bots/maires/tweeted_maires.txt
-2026-12-20 17:46:33,606 - INFO - Historique chargé: 1961 maires déjà tweetés
-2026-12-20 17:46:33,627 - INFO - Nombre de maires actifs uniques: 34637
-2026-12-20 17:46:33,627 - INFO - Nombre de maires déjà tweetés: 1961
-2026-12-20 17:46:33,628 - INFO - Sélectionné: 67540 - Christine OTT-DOLLINGER (nouveau maire)
-2026-12-20 17:46:33,630 - INFO - Tweet: 🏛 La #maire de Wintershouse (Bas-Rhin) est Christine OTT-DOLLINGER (48 ans) #MairesdeFrance 🇫🇷
-2026-12-20 17:46:33,916 - INFO - Sauvegarde effectuée: 67540 - Christine OTT-DOLLINGER
-2026-12-20 17:46:33,916 - INFO - Succès: Response(data={'edit_history_tweet_ids': [''], 'id': '2134707039393939753', 'text': '🏛 La #maire de Wintershouse (Bas-Rhin) est Christine OTT-DOLLINGER (48 ans) #MairesdeFrance 🇫🇷'}, includes={}, errors=[], meta={})
-2026-12-20 17:46:33,918 - INFO - === Fin ===
-2026-12-21 11:46:34,272 - INFO - === Démarrage Maires ===
-2026-12-21 11:46:34,273 - INFO - WORKING_DIR: /home/runner/work/Bots/Bots/maires
 2026-12-21 11:46:34,273 - INFO - Fichier historique: /home/runner/work/Bots/Bots/maires/tweeted_maires.txt
 2026-12-21 11:46:34,365 - INFO - Historique chargé: 1962 maires déjà tweetés
 2026-12-21 11:46:34,390 - INFO - Nombre de maires actifs uniques: 34637
@@ -106,3 +95,14 @@
 2026-12-25 11:46:29,310 - INFO - Sauvegarde effectuée: 91111 - Emmanuel DASSA
 2026-12-25 11:46:29,310 - INFO - Succès: Response(data={'edit_history_tweet_ids': [''], 'id': '2136428362486931803', 'text': '🏛 Le #maire de Briis-Sous-Forges (Essonne) est Emmanuel DASSA (50 ans) #MairesdeFrance 🇫🇷'}, includes={}, errors=[], meta={})
 2026-12-25 11:46:29,311 - INFO - === Fin ===
+2026-12-25 17:46:32,094 - INFO - === Démarrage Maires ===
+2026-12-25 17:46:32,094 - INFO - WORKING_DIR: /home/runner/work/Bots/Bots/maires
+2026-12-25 17:46:32,094 - INFO - Fichier historique: /home/runner/work/Bots/Bots/maires/tweeted_maires.txt
+2026-12-25 17:46:32,167 - INFO - Historique chargé: 1971 maires déjà tweetés
+2026-12-25 17:46:32,185 - INFO - Nombre de maires actifs uniques: 34637
+2026-12-25 17:46:32,185 - INFO - Nombre de maires déjà tweetés: 1971
+2026-12-25 17:46:32,186 - INFO - Sélectionné: 36230 - Philippe MÉTIVIER (nouveau maire)
+2026-12-25 17:46:32,188 - INFO - Tweet: 🏛 Le #maire de Vatan (Indre) est Philippe MÉTIVIER (69 ans) #MairesdeFrance 🇫🇷
+2026-12-25 17:46:32,431 - INFO - Sauvegarde effectuée: 36230 - Philippe MÉTIVIER
+2026-12-25 17:46:32,431 - INFO - Succès: Response(data={'edit_history_tweet_ids': [''], 'id': '2136518972514140625', 'text': '🏛 Le #maire de Vatan (Indre) est Philippe MÉTIVIER (69 ans) #MairesdeFrance 🇫🇷'}, includes={}, errors=[], meta={})
+2026-12-25 17:46:32,433 - INFO - === Fin ===
