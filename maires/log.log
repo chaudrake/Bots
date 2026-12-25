@@ -1,14 +1,3 @@
-2026-12-20 11:46:33,663 - INFO - Fichier historique: /home/runner/work/Bots/Bots/maires/tweeted_maires.txt
-2026-12-20 11:46:33,737 - INFO - Historique chargé: 1960 maires déjà tweetés
-2026-12-20 11:46:33,758 - INFO - Nombre de maires actifs uniques: 34637
-2026-12-20 11:46:33,758 - INFO - Nombre de maires déjà tweetés: 1960
-2026-12-20 11:46:33,759 - INFO - Sélectionné: 08388 - Christophe PONCELET (nouveau maire)
-2026-12-20 11:46:33,762 - INFO - Tweet: 🏛 Le #maire de Saint-Marceau (Var) est Christophe PONCELET (61 ans) #MairesdeFrance 🇫🇷
-2026-12-20 11:46:33,995 - INFO - Sauvegarde effectuée: 08388 - Christophe PONCELET
-2026-12-20 11:46:33,995 - INFO - Succès: Response(data={'edit_history_tweet_ids': [''], 'id': '2134616442872234147', 'text': '🏛 Le #maire de Saint-Marceau (Var) est Christophe PONCELET (61 ans) #MairesdeFrance 🇫🇷'}, includes={}, errors=[], meta={})
-2026-12-20 11:46:33,997 - INFO - === Fin ===
-2026-12-20 17:46:33,518 - INFO - === Démarrage Maires ===
-2026-12-20 17:46:33,518 - INFO - WORKING_DIR: /home/runner/work/Bots/Bots/maires
 2026-12-20 17:46:33,518 - INFO - Fichier historique: /home/runner/work/Bots/Bots/maires/tweeted_maires.txt
 2026-12-20 17:46:33,606 - INFO - Historique chargé: 1961 maires déjà tweetés
 2026-12-20 17:46:33,627 - INFO - Nombre de maires actifs uniques: 34637
@@ -106,3 +95,14 @@
 2026-12-24 17:46:33,527 - INFO - Sauvegarde effectuée: 07154 - Thibault ROBERT
 2026-12-24 17:46:33,527 - INFO - Succès: Response(data={'edit_history_tweet_ids': [''], 'id': '2136156589253898468', 'text': "🏛 Le #maire de Mazan-L'Abbaye (Saône-et-Loire) est Thibault ROBERT (40 ans) #MairesdeFrance 🇫🇷"}, includes={}, errors=[], meta={})
 2026-12-24 17:46:33,529 - INFO - === Fin ===
+2026-12-25 11:46:28,989 - INFO - === Démarrage Maires ===
+2026-12-25 11:46:28,989 - INFO - WORKING_DIR: /home/runner/work/Bots/Bots/maires
+2026-12-25 11:46:28,989 - INFO - Fichier historique: /home/runner/work/Bots/Bots/maires/tweeted_maires.txt
+2026-12-25 11:46:29,048 - INFO - Historique chargé: 1970 maires déjà tweetés
+2026-12-25 11:46:29,066 - INFO - Nombre de maires actifs uniques: 34637
+2026-12-25 11:46:29,067 - INFO - Nombre de maires déjà tweetés: 1970
+2026-12-25 11:46:29,068 - INFO - Sélectionné: 91111 - Emmanuel DASSA (nouveau maire)
+2026-12-25 11:46:29,070 - INFO - Tweet: 🏛 Le #maire de Briis-Sous-Forges (Essonne) est Emmanuel DASSA (50 ans) #MairesdeFrance 🇫🇷
+2026-12-25 11:46:29,310 - INFO - Sauvegarde effectuée: 91111 - Emmanuel DASSA
+2026-12-25 11:46:29,310 - INFO - Succès: Response(data={'edit_history_tweet_ids': [''], 'id': '2136428362486931803', 'text': '🏛 Le #maire de Briis-Sous-Forges (Essonne) est Emmanuel DASSA (50 ans) #MairesdeFrance 🇫🇷'}, includes={}, errors=[], meta={})
+2026-12-25 11:46:29,311 - INFO - === Fin ===
