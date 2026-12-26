@@ -1,14 +1,3 @@
-2026-12-21 11:46:34,273 - INFO - Fichier historique: /home/runner/work/Bots/Bots/maires/tweeted_maires.txt
-2026-12-21 11:46:34,365 - INFO - Historique chargé: 1962 maires déjà tweetés
-2026-12-21 11:46:34,390 - INFO - Nombre de maires actifs uniques: 34637
-2026-12-21 11:46:34,390 - INFO - Nombre de maires déjà tweetés: 1962
-2026-12-21 11:46:34,392 - INFO - Sélectionné: 37165 - Natalie SENNEGON (nouveau maire)
-2026-12-21 11:46:34,394 - INFO - Tweet: 🏛 La #maire de Neuil (Indre-et-Loire) est Natalie SENNEGON (70 ans) #MairesdeFrance 🇫🇷
-2026-12-21 11:46:34,639 - INFO - Sauvegarde effectuée: 37165 - Natalie SENNEGON
-2026-12-21 11:46:34,639 - INFO - Succès: Response(data={'edit_history_tweet_ids': [''], 'id': '2134978833350611374', 'text': '🏛 La #maire de Neuil (Indre-et-Loire) est Natalie SENNEGON (70 ans) #MairesdeFrance 🇫🇷'}, includes={}, errors=[], meta={})
-2026-12-21 11:46:34,641 - INFO - === Fin ===
-2026-12-21 17:46:26,724 - INFO - === Démarrage Maires ===
-2026-12-21 17:46:26,725 - INFO - WORKING_DIR: /home/runner/work/Bots/Bots/maires
 2026-12-21 17:46:26,725 - INFO - Fichier historique: /home/runner/work/Bots/Bots/maires/tweeted_maires.txt
 2026-12-21 17:46:26,786 - INFO - Historique chargé: 1963 maires déjà tweetés
 2026-12-21 17:46:26,803 - INFO - Nombre de maires actifs uniques: 34637
@@ -106,3 +95,14 @@
 2026-12-25 17:46:32,431 - INFO - Sauvegarde effectuée: 36230 - Philippe MÉTIVIER
 2026-12-25 17:46:32,431 - INFO - Succès: Response(data={'edit_history_tweet_ids': [''], 'id': '2136518972514140625', 'text': '🏛 Le #maire de Vatan (Indre) est Philippe MÉTIVIER (69 ans) #MairesdeFrance 🇫🇷'}, includes={}, errors=[], meta={})
 2026-12-25 17:46:32,433 - INFO - === Fin ===
+2026-12-26 11:46:39,332 - INFO - === Démarrage Maires ===
+2026-12-26 11:46:39,332 - INFO - WORKING_DIR: /home/runner/work/Bots/Bots/maires
+2026-12-26 11:46:39,332 - INFO - Fichier historique: /home/runner/work/Bots/Bots/maires/tweeted_maires.txt
+2026-12-26 11:46:39,400 - INFO - Historique chargé: 1972 maires déjà tweetés
+2026-12-26 11:46:39,417 - INFO - Nombre de maires actifs uniques: 34637
+2026-12-26 11:46:39,417 - INFO - Nombre de maires déjà tweetés: 1972
+2026-12-26 11:46:39,418 - INFO - Sélectionné: 72349 - Michel MUSSET (nouveau maire)
+2026-12-26 11:46:39,420 - INFO - Tweet: 🏛 Le #maire de Teillé (Sarthe) est Michel MUSSET (70 ans) #MairesdeFrance 🇫🇷
+2026-12-26 11:46:39,630 - INFO - Sauvegarde effectuée: 72349 - Michel MUSSET
+2026-12-26 11:46:39,630 - INFO - Succès: Response(data={'edit_history_tweet_ids': [''], 'id': '2136790793637486848', 'text': '🏛 Le #maire de Teillé (Sarthe) est Michel MUSSET (70 ans) #MairesdeFrance 🇫🇷'}, includes={}, errors=[], meta={})
+2026-12-26 11:46:39,632 - INFO - === Fin ===
