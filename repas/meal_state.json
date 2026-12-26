@@ -87,7 +87,8 @@
     "Pâtes carbonara",
     "Tartare de thon et avocat",
     "Quiche lorraine maison avec salade verte",
-    "Jambalaya de poulet accompagné de riz"
+    "Jambalaya de poulet accompagné de riz",
+    "Cassoulet"
   ],
   "used_entrees": [
     "Gaspacho de tomates",
@@ -109,6 +110,7 @@
     "Bruschetta tomate-basilic",
     "Assiette de tomates et crevettes froides",
     "Chipirons sautés à l'ail",
-    "Gazpacho andalou"
+    "Gazpacho andalou",
+    "Soupe miso"
   ]
 }
