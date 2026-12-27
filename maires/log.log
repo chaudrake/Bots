@@ -1,14 +1,3 @@
-2026-12-22 17:46:39,248 - INFO - Fichier historique: /home/runner/work/Bots/Bots/maires/tweeted_maires.txt
-2026-12-22 17:46:39,315 - INFO - Historique chargé: 1965 maires déjà tweetés
-2026-12-22 17:46:39,331 - INFO - Nombre de maires actifs uniques: 34637
-2026-12-22 17:46:39,331 - INFO - Nombre de maires déjà tweetés: 1965
-2026-12-22 17:46:39,332 - INFO - Sélectionné: 56042 - Freddy JAHIER (nouveau maire)
-2026-12-22 17:46:39,333 - INFO - Tweet: 🏛 Le #maire de Colpo (Morbihan) est Freddy JAHIER (67 ans) #MairesdeFrance 🇫🇷
-2026-12-22 17:46:39,536 - INFO - Sauvegarde effectuée: 56042 - Freddy JAHIER
-2026-12-22 17:46:39,536 - INFO - Succès: Response(data={'edit_history_tweet_ids': [''], 'id': '2135431838793699744', 'text': '🏛 Le #maire de Colpo (Morbihan) est Freddy JAHIER (67 ans) #MairesdeFrance 🇫🇷'}, includes={}, errors=[], meta={})
-2026-12-22 17:46:39,538 - INFO - === Fin ===
-2026-12-23 11:46:32,121 - INFO - === Démarrage Maires ===
-2026-12-23 11:46:32,122 - INFO - WORKING_DIR: /home/runner/work/Bots/Bots/maires
 2026-12-23 11:46:32,122 - INFO - Fichier historique: /home/runner/work/Bots/Bots/maires/tweeted_maires.txt
 2026-12-23 11:46:32,213 - INFO - Historique chargé: 1966 maires déjà tweetés
 2026-12-23 11:46:32,239 - INFO - Nombre de maires actifs uniques: 34637
@@ -106,3 +95,14 @@
 2026-12-27 11:46:33,533 - INFO - Sauvegarde effectuée: 26016 - Justine EFFANTIN
 2026-12-27 11:46:33,533 - INFO - Succès: Response(data={'edit_history_tweet_ids': [''], 'id': '2137153155963965641', 'text': '🏛 La #maire de Aubres (Drôme) est Justine EFFANTIN (38 ans) #MairesdeFrance 🇫🇷'}, includes={}, errors=[], meta={})
 2026-12-27 11:46:33,535 - INFO - === Fin ===
+2026-12-27 17:46:31,058 - INFO - === Démarrage Maires ===
+2026-12-27 17:46:31,058 - INFO - WORKING_DIR: /home/runner/work/Bots/Bots/maires
+2026-12-27 17:46:31,058 - INFO - Fichier historique: /home/runner/work/Bots/Bots/maires/tweeted_maires.txt
+2026-12-27 17:46:31,129 - INFO - Historique chargé: 1975 maires déjà tweetés
+2026-12-27 17:46:31,147 - INFO - Nombre de maires actifs uniques: 34637
+2026-12-27 17:46:31,147 - INFO - Nombre de maires déjà tweetés: 1975
+2026-12-27 17:46:31,148 - INFO - Sélectionné: 70037 - Dominique PERILLOUX (nouveau maire)
+2026-12-27 17:46:31,149 - INFO - Tweet: 🏛 Le #maire de Autet (Haute-Saône) est Dominique PERILLOUX (75 ans) #MairesdeFrance 🇫🇷
+2026-12-27 17:46:31,383 - INFO - Sauvegarde effectuée: 70037 - Dominique PERILLOUX
+2026-12-27 17:46:31,383 - INFO - Succès: Response(data={'edit_history_tweet_ids': [''], 'id': '2137243743900086322', 'text': '🏛 Le #maire de Autet (Haute-Saône) est Dominique PERILLOUX (75 ans) #MairesdeFrance 🇫🇷'}, includes={}, errors=[], meta={})
+2026-12-27 17:46:31,385 - INFO - === Fin ===
