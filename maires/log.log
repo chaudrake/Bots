@@ -1,14 +1,3 @@
-2026-12-23 17:46:28,992 - INFO - Fichier historique: /home/runner/work/Bots/Bots/maires/tweeted_maires.txt
-2026-12-23 17:46:29,051 - INFO - Historique chargé: 1967 maires déjà tweetés
-2026-12-23 17:46:29,064 - INFO - Nombre de maires actifs uniques: 34637
-2026-12-23 17:46:29,064 - INFO - Nombre de maires déjà tweetés: 1967
-2026-12-23 17:46:29,064 - INFO - Sélectionné: 80501 - Antoine BACQUET (nouveau maire)
-2026-12-23 17:46:29,066 - INFO - Tweet: 🏛 Le #maire de Maison-Ponthieu (Somme) est Antoine BACQUET (35 ans) #MairesdeFrance 🇫🇷
-2026-12-23 17:46:29,335 - INFO - Sauvegarde effectuée: 80501 - Antoine BACQUET
-2026-12-23 17:46:29,335 - INFO - Succès: Response(data={'edit_history_tweet_ids': [''], 'id': '2135794183805751407', 'text': '🏛 Le #maire de Maison-Ponthieu (Somme) est Antoine BACQUET (35 ans) #MairesdeFrance 🇫🇷'}, includes={}, errors=[], meta={})
-2026-12-23 17:46:29,337 - INFO - === Fin ===
-2026-12-24 11:46:32,864 - INFO - === Démarrage Maires ===
-2026-12-24 11:46:32,864 - INFO - WORKING_DIR: /home/runner/work/Bots/Bots/maires
 2026-12-24 11:46:32,864 - INFO - Fichier historique: /home/runner/work/Bots/Bots/maires/tweeted_maires.txt
 2026-12-24 11:46:32,952 - INFO - Historique chargé: 1968 maires déjà tweetés
 2026-12-24 11:46:32,975 - INFO - Nombre de maires actifs uniques: 34637
@@ -106,3 +95,14 @@
 2026-12-28 11:46:31,025 - INFO - Sauvegarde effectuée: 85074 - Thierry PRIOUZEAU
 2026-12-28 11:46:31,026 - INFO - Succès: Response(data={'edit_history_tweet_ids': [''], 'id': '2137515533280919792', 'text': '🏛 Le #maire de La Couture (Vendée) est Thierry PRIOUZEAU (69 ans) #MairesdeFrance 🇫🇷'}, includes={}, errors=[], meta={})
 2026-12-28 11:46:31,028 - INFO - === Fin ===
+2026-12-28 17:46:35,702 - INFO - === Démarrage Maires ===
+2026-12-28 17:46:35,703 - INFO - WORKING_DIR: /home/runner/work/Bots/Bots/maires
+2026-12-28 17:46:35,703 - INFO - Fichier historique: /home/runner/work/Bots/Bots/maires/tweeted_maires.txt
+2026-12-28 17:46:35,803 - INFO - Historique chargé: 1977 maires déjà tweetés
+2026-12-28 17:46:35,825 - INFO - Nombre de maires actifs uniques: 34637
+2026-12-28 17:46:35,825 - INFO - Nombre de maires déjà tweetés: 1977
+2026-12-28 17:46:35,827 - INFO - Sélectionné: 09102 - André CARBONNEL (nouveau maire)
+2026-12-28 17:46:35,829 - INFO - Tweet: 🏛 Le #maire de Coutens (Essonne) est André CARBONNEL (71 ans) #MairesdeFrance 🇫🇷
+2026-12-28 17:46:36,116 - INFO - Sauvegarde effectuée: 09102 - André CARBONNEL
+2026-12-28 17:46:36,116 - INFO - Succès: Response(data={'edit_history_tweet_ids': [''], 'id': '2137606151537586587', 'text': '🏛 Le #maire de Coutens (Essonne) est André CARBONNEL (71 ans) #MairesdeFrance 🇫🇷'}, includes={}, errors=[], meta={})
+2026-12-28 17:46:36,118 - INFO - === Fin ===
