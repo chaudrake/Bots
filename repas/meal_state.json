@@ -97,7 +97,8 @@
     "Carpaccio de bœuf avec parmesan et roquette",
     "Tartine de fromage de chèvre et miel",
     "Légumes grillés à la sarriette",
-    "Raclette"
+    "Raclette",
+    "Arancini à la sicilienne"
   ],
   "used_entrees": [
     "Gaspacho de tomates",
@@ -126,6 +127,7 @@
     "Des huîtres",
     "Billes de melon au Porto (ou nature)",
     "Filets de sardine",
-    "Tacos avocat saumon"
+    "Tacos avocat saumon",
+    "Gaspacho de concombres"
   ]
 }
