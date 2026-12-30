@@ -1,14 +1,3 @@
-2026-12-25 17:46:32,094 - INFO - Fichier historique: /home/runner/work/Bots/Bots/maires/tweeted_maires.txt
-2026-12-25 17:46:32,167 - INFO - Historique chargé: 1971 maires déjà tweetés
-2026-12-25 17:46:32,185 - INFO - Nombre de maires actifs uniques: 34637
-2026-12-25 17:46:32,185 - INFO - Nombre de maires déjà tweetés: 1971
-2026-12-25 17:46:32,186 - INFO - Sélectionné: 36230 - Philippe MÉTIVIER (nouveau maire)
-2026-12-25 17:46:32,188 - INFO - Tweet: 🏛 Le #maire de Vatan (Indre) est Philippe MÉTIVIER (69 ans) #MairesdeFrance 🇫🇷
-2026-12-25 17:46:32,431 - INFO - Sauvegarde effectuée: 36230 - Philippe MÉTIVIER
-2026-12-25 17:46:32,431 - INFO - Succès: Response(data={'edit_history_tweet_ids': [''], 'id': '2136518972514140625', 'text': '🏛 Le #maire de Vatan (Indre) est Philippe MÉTIVIER (69 ans) #MairesdeFrance 🇫🇷'}, includes={}, errors=[], meta={})
-2026-12-25 17:46:32,433 - INFO - === Fin ===
-2026-12-26 11:46:39,332 - INFO - === Démarrage Maires ===
-2026-12-26 11:46:39,332 - INFO - WORKING_DIR: /home/runner/work/Bots/Bots/maires
 2026-12-26 11:46:39,332 - INFO - Fichier historique: /home/runner/work/Bots/Bots/maires/tweeted_maires.txt
 2026-12-26 11:46:39,400 - INFO - Historique chargé: 1972 maires déjà tweetés
 2026-12-26 11:46:39,417 - INFO - Nombre de maires actifs uniques: 34637
@@ -106,3 +95,14 @@
 2026-12-30 11:46:32,172 - INFO - Sauvegarde effectuée: 67260 - Jean-Louis KLIPFEL
 2026-12-30 11:46:32,172 - INFO - Succès: Response(data={'edit_history_tweet_ids': [''], 'id': '2138240313734902008', 'text': '🏛 Le #maire de Laubach (Bas-Rhin) est Jean-Louis KLIPFEL (73 ans) #MairesdeFrance 🇫🇷'}, includes={}, errors=[], meta={})
 2026-12-30 11:46:32,174 - INFO - === Fin ===
+2026-12-30 17:46:26,761 - INFO - === Démarrage Maires ===
+2026-12-30 17:46:26,761 - INFO - WORKING_DIR: /home/runner/work/Bots/Bots/maires
+2026-12-30 17:46:26,761 - INFO - Fichier historique: /home/runner/work/Bots/Bots/maires/tweeted_maires.txt
+2026-12-30 17:46:26,831 - INFO - Historique chargé: 1981 maires déjà tweetés
+2026-12-30 17:46:26,846 - INFO - Nombre de maires actifs uniques: 34637
+2026-12-30 17:46:26,846 - INFO - Nombre de maires déjà tweetés: 1981
+2026-12-30 17:46:26,847 - INFO - Sélectionné: 36064 - Jean-Marc VERRHIEST (nouveau maire)
+2026-12-30 17:46:26,848 - INFO - Tweet: 🏛 Le #maire de Diors (Indre) est Jean-Marc VERRHIEST (62 ans) #MairesdeFrance 🇫🇷
+2026-12-30 17:46:27,124 - INFO - Sauvegarde effectuée: 36064 - Jean-Marc VERRHIEST
+2026-12-30 17:46:27,124 - INFO - Succès: Response(data={'edit_history_tweet_ids': [''], 'id': '2138330889612378204', 'text': '🏛 Le #maire de Diors (Indre) est Jean-Marc VERRHIEST (62 ans) #MairesdeFrance 🇫🇷'}, includes={}, errors=[], meta={})
+2026-12-30 17:46:27,125 - INFO - === Fin ===
