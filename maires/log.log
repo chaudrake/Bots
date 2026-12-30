@@ -1,14 +1,3 @@
-2026-12-25 11:46:28,989 - INFO - Fichier historique: /home/runner/work/Bots/Bots/maires/tweeted_maires.txt
-2026-12-25 11:46:29,048 - INFO - Historique chargé: 1970 maires déjà tweetés
-2026-12-25 11:46:29,066 - INFO - Nombre de maires actifs uniques: 34637
-2026-12-25 11:46:29,067 - INFO - Nombre de maires déjà tweetés: 1970
-2026-12-25 11:46:29,068 - INFO - Sélectionné: 91111 - Emmanuel DASSA (nouveau maire)
-2026-12-25 11:46:29,070 - INFO - Tweet: 🏛 Le #maire de Briis-Sous-Forges (Essonne) est Emmanuel DASSA (50 ans) #MairesdeFrance 🇫🇷
-2026-12-25 11:46:29,310 - INFO - Sauvegarde effectuée: 91111 - Emmanuel DASSA
-2026-12-25 11:46:29,310 - INFO - Succès: Response(data={'edit_history_tweet_ids': [''], 'id': '2136428362486931803', 'text': '🏛 Le #maire de Briis-Sous-Forges (Essonne) est Emmanuel DASSA (50 ans) #MairesdeFrance 🇫🇷'}, includes={}, errors=[], meta={})
-2026-12-25 11:46:29,311 - INFO - === Fin ===
-2026-12-25 17:46:32,094 - INFO - === Démarrage Maires ===
-2026-12-25 17:46:32,094 - INFO - WORKING_DIR: /home/runner/work/Bots/Bots/maires
 2026-12-25 17:46:32,094 - INFO - Fichier historique: /home/runner/work/Bots/Bots/maires/tweeted_maires.txt
 2026-12-25 17:46:32,167 - INFO - Historique chargé: 1971 maires déjà tweetés
 2026-12-25 17:46:32,185 - INFO - Nombre de maires actifs uniques: 34637
@@ -106,3 +95,14 @@
 2026-12-29 17:46:33,022 - INFO - Sauvegarde effectuée: 80633 - Thierry BIZET
 2026-12-29 17:46:33,022 - INFO - Succès: Response(data={'edit_history_tweet_ids': [''], 'id': '2137968526434664742', 'text': '🏛 Le #maire de Ponthoile (Somme) est Thierry BIZET (63 ans) #MairesdeFrance 🇫🇷'}, includes={}, errors=[], meta={})
 2026-12-29 17:46:33,024 - INFO - === Fin ===
+2026-12-30 11:46:31,829 - INFO - === Démarrage Maires ===
+2026-12-30 11:46:31,829 - INFO - WORKING_DIR: /home/runner/work/Bots/Bots/maires
+2026-12-30 11:46:31,829 - INFO - Fichier historique: /home/runner/work/Bots/Bots/maires/tweeted_maires.txt
+2026-12-30 11:46:31,902 - INFO - Historique chargé: 1980 maires déjà tweetés
+2026-12-30 11:46:31,920 - INFO - Nombre de maires actifs uniques: 34637
+2026-12-30 11:46:31,920 - INFO - Nombre de maires déjà tweetés: 1980
+2026-12-30 11:46:31,921 - INFO - Sélectionné: 67260 - Jean-Louis KLIPFEL (nouveau maire)
+2026-12-30 11:46:31,923 - INFO - Tweet: 🏛 Le #maire de Laubach (Bas-Rhin) est Jean-Louis KLIPFEL (73 ans) #MairesdeFrance 🇫🇷
+2026-12-30 11:46:32,172 - INFO - Sauvegarde effectuée: 67260 - Jean-Louis KLIPFEL
+2026-12-30 11:46:32,172 - INFO - Succès: Response(data={'edit_history_tweet_ids': [''], 'id': '2138240313734902008', 'text': '🏛 Le #maire de Laubach (Bas-Rhin) est Jean-Louis KLIPFEL (73 ans) #MairesdeFrance 🇫🇷'}, includes={}, errors=[], meta={})
+2026-12-30 11:46:32,174 - INFO - === Fin ===
