@@ -1,14 +1,3 @@
-2026-12-26 17:46:31,369 - INFO - Fichier historique: /home/runner/work/Bots/Bots/maires/tweeted_maires.txt
-2026-12-26 17:46:31,449 - INFO - Historique chargé: 1973 maires déjà tweetés
-2026-12-26 17:46:31,471 - INFO - Nombre de maires actifs uniques: 34637
-2026-12-26 17:46:31,471 - INFO - Nombre de maires déjà tweetés: 1973
-2026-12-26 17:46:31,473 - INFO - Sélectionné: 88126 - Emmanuelle BLAISING (nouveau maire)
-2026-12-26 17:46:31,475 - INFO - Tweet: 🏛 La #maire de Darnieulles (Vosges) est Emmanuelle BLAISING (59 ans) #MairesdeFrance 🇫🇷
-2026-12-26 17:46:31,709 - INFO - Sauvegarde effectuée: 88126 - Emmanuelle BLAISING
-2026-12-26 17:46:31,709 - INFO - Succès: Response(data={'edit_history_tweet_ids': [''], 'id': '2136881357380849795', 'text': '🏛 La #maire de Darnieulles (Vosges) est Emmanuelle BLAISING (59 ans) #MairesdeFrance 🇫🇷'}, includes={}, errors=[], meta={})
-2026-12-26 17:46:31,711 - INFO - === Fin ===
-2026-12-27 11:46:33,125 - INFO - === Démarrage Maires ===
-2026-12-27 11:46:33,125 - INFO - WORKING_DIR: /home/runner/work/Bots/Bots/maires
 2026-12-27 11:46:33,125 - INFO - Fichier historique: /home/runner/work/Bots/Bots/maires/tweeted_maires.txt
 2026-12-27 11:46:33,212 - INFO - Historique chargé: 1974 maires déjà tweetés
 2026-12-27 11:46:33,239 - INFO - Nombre de maires actifs uniques: 34637
@@ -106,3 +95,14 @@
 2026-12-31 11:46:32,601 - INFO - Sauvegarde effectuée: 48048 - Philippe PIN
 2026-12-31 11:46:32,602 - INFO - Succès: Response(data={'edit_history_tweet_ids': [''], 'id': '2138602703504674924', 'text': "🏛 Le #maire de Cheylard-L'Evêque (Lozère) est Philippe PIN (68 ans) #MairesdeFrance 🇫🇷"}, includes={}, errors=[], meta={})
 2026-12-31 11:46:32,603 - INFO - === Fin ===
+2026-12-31 17:46:26,081 - INFO - === Démarrage Maires ===
+2026-12-31 17:46:26,081 - INFO - WORKING_DIR: /home/runner/work/Bots/Bots/maires
+2026-12-31 17:46:26,081 - INFO - Fichier historique: /home/runner/work/Bots/Bots/maires/tweeted_maires.txt
+2026-12-31 17:46:26,137 - INFO - Historique chargé: 1983 maires déjà tweetés
+2026-12-31 17:46:26,151 - INFO - Nombre de maires actifs uniques: 34637
+2026-12-31 17:46:26,151 - INFO - Nombre de maires déjà tweetés: 1983
+2026-12-31 17:46:26,152 - INFO - Sélectionné: 50182 - Philippe CLEROT (nouveau maire)
+2026-12-31 17:46:26,153 - INFO - Tweet: 🏛 Le #maire de La Feuillie (Manche) est Philippe CLEROT (68 ans) #MairesdeFrance 🇫🇷
+2026-12-31 17:46:26,459 - INFO - Sauvegarde effectuée: 50182 - Philippe CLEROT
+2026-12-31 17:46:26,459 - INFO - Succès: Response(data={'edit_history_tweet_ids': [''], 'id': '2138693274562887730', 'text': '🏛 Le #maire de La Feuillie (Manche) est Philippe CLEROT (68 ans) #MairesdeFrance 🇫🇷'}, includes={}, errors=[], meta={})
+2026-12-31 17:46:26,461 - INFO - === Fin ===
