@@ -1,14 +1,3 @@
-2026-12-26 11:46:39,332 - INFO - Fichier historique: /home/runner/work/Bots/Bots/maires/tweeted_maires.txt
-2026-12-26 11:46:39,400 - INFO - Historique chargé: 1972 maires déjà tweetés
-2026-12-26 11:46:39,417 - INFO - Nombre de maires actifs uniques: 34637
-2026-12-26 11:46:39,417 - INFO - Nombre de maires déjà tweetés: 1972
-2026-12-26 11:46:39,418 - INFO - Sélectionné: 72349 - Michel MUSSET (nouveau maire)
-2026-12-26 11:46:39,420 - INFO - Tweet: 🏛 Le #maire de Teillé (Sarthe) est Michel MUSSET (70 ans) #MairesdeFrance 🇫🇷
-2026-12-26 11:46:39,630 - INFO - Sauvegarde effectuée: 72349 - Michel MUSSET
-2026-12-26 11:46:39,630 - INFO - Succès: Response(data={'edit_history_tweet_ids': [''], 'id': '2136790793637486848', 'text': '🏛 Le #maire de Teillé (Sarthe) est Michel MUSSET (70 ans) #MairesdeFrance 🇫🇷'}, includes={}, errors=[], meta={})
-2026-12-26 11:46:39,632 - INFO - === Fin ===
-2026-12-26 17:46:31,368 - INFO - === Démarrage Maires ===
-2026-12-26 17:46:31,369 - INFO - WORKING_DIR: /home/runner/work/Bots/Bots/maires
 2026-12-26 17:46:31,369 - INFO - Fichier historique: /home/runner/work/Bots/Bots/maires/tweeted_maires.txt
 2026-12-26 17:46:31,449 - INFO - Historique chargé: 1973 maires déjà tweetés
 2026-12-26 17:46:31,471 - INFO - Nombre de maires actifs uniques: 34637
@@ -106,3 +95,14 @@
 2026-12-30 17:46:27,124 - INFO - Sauvegarde effectuée: 36064 - Jean-Marc VERRHIEST
 2026-12-30 17:46:27,124 - INFO - Succès: Response(data={'edit_history_tweet_ids': [''], 'id': '2138330889612378204', 'text': '🏛 Le #maire de Diors (Indre) est Jean-Marc VERRHIEST (62 ans) #MairesdeFrance 🇫🇷'}, includes={}, errors=[], meta={})
 2026-12-30 17:46:27,125 - INFO - === Fin ===
+2026-12-31 11:46:32,273 - INFO - === Démarrage Maires ===
+2026-12-31 11:46:32,273 - INFO - WORKING_DIR: /home/runner/work/Bots/Bots/maires
+2026-12-31 11:46:32,273 - INFO - Fichier historique: /home/runner/work/Bots/Bots/maires/tweeted_maires.txt
+2026-12-31 11:46:32,346 - INFO - Historique chargé: 1982 maires déjà tweetés
+2026-12-31 11:46:32,365 - INFO - Nombre de maires actifs uniques: 34637
+2026-12-31 11:46:32,366 - INFO - Nombre de maires déjà tweetés: 1982
+2026-12-31 11:46:32,367 - INFO - Sélectionné: 48048 - Philippe PIN (nouveau maire)
+2026-12-31 11:46:32,369 - INFO - Tweet: 🏛 Le #maire de Cheylard-L'Evêque (Lozère) est Philippe PIN (68 ans) #MairesdeFrance 🇫🇷
+2026-12-31 11:46:32,601 - INFO - Sauvegarde effectuée: 48048 - Philippe PIN
+2026-12-31 11:46:32,602 - INFO - Succès: Response(data={'edit_history_tweet_ids': [''], 'id': '2138602703504674924', 'text': "🏛 Le #maire de Cheylard-L'Evêque (Lozère) est Philippe PIN (68 ans) #MairesdeFrance 🇫🇷"}, includes={}, errors=[], meta={})
+2026-12-31 11:46:32,603 - INFO - === Fin ===
