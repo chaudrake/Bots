@@ -106,7 +106,8 @@
     "Soupe de lentilles corail coco",
     "Gratin dauphinois avec une viande grillée (steak ou escalope)",
     "Wrap de thon",
-    "Aubergines à la parmigiana"
+    "Aubergines à la parmigiana",
+    "Chili con carne (avec ou sans viande)"
   ],
   "used_entrees": [
     "Gaspacho de tomates",
@@ -141,6 +142,7 @@
     "Gougères au Maroilles",
     "Beignets de morue",
     "Halloumi grillé au basilic",
-    "Brocoli rôti à l’ail"
+    "Brocoli rôti à l’ail",
+    "Caviar d'aubergine"
   ]
 }
