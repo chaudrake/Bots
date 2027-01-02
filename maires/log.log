@@ -1,14 +1,3 @@
-2026-12-28 11:46:30,674 - INFO - Fichier historique: /home/runner/work/Bots/Bots/maires/tweeted_maires.txt
-2026-12-28 11:46:30,764 - INFO - Historique chargé: 1976 maires déjà tweetés
-2026-12-28 11:46:30,787 - INFO - Nombre de maires actifs uniques: 34637
-2026-12-28 11:46:30,787 - INFO - Nombre de maires déjà tweetés: 1976
-2026-12-28 11:46:30,789 - INFO - Sélectionné: 85074 - Thierry PRIOUZEAU (nouveau maire)
-2026-12-28 11:46:30,791 - INFO - Tweet: 🏛 Le #maire de La Couture (Vendée) est Thierry PRIOUZEAU (69 ans) #MairesdeFrance 🇫🇷
-2026-12-28 11:46:31,025 - INFO - Sauvegarde effectuée: 85074 - Thierry PRIOUZEAU
-2026-12-28 11:46:31,026 - INFO - Succès: Response(data={'edit_history_tweet_ids': [''], 'id': '2137515533280919792', 'text': '🏛 Le #maire de La Couture (Vendée) est Thierry PRIOUZEAU (69 ans) #MairesdeFrance 🇫🇷'}, includes={}, errors=[], meta={})
-2026-12-28 11:46:31,028 - INFO - === Fin ===
-2026-12-28 17:46:35,702 - INFO - === Démarrage Maires ===
-2026-12-28 17:46:35,703 - INFO - WORKING_DIR: /home/runner/work/Bots/Bots/maires
 2026-12-28 17:46:35,703 - INFO - Fichier historique: /home/runner/work/Bots/Bots/maires/tweeted_maires.txt
 2026-12-28 17:46:35,803 - INFO - Historique chargé: 1977 maires déjà tweetés
 2026-12-28 17:46:35,825 - INFO - Nombre de maires actifs uniques: 34637
@@ -106,3 +95,14 @@
 2027-01-01 17:46:27,621 - INFO - Sauvegarde effectuée: 02130 - Christian LEGRAND
 2027-01-01 17:46:27,621 - INFO - Succès: Response(data={'edit_history_tweet_ids': [''], 'id': '2139055667545555235', 'text': "🏛 Le #maire de Bucilly (Côte-d'Or) est Christian LEGRAND (70 ans) #MairesdeFrance 🇫🇷"}, includes={}, errors=[], meta={})
 2027-01-01 17:46:27,623 - INFO - === Fin ===
+2027-01-02 11:46:38,006 - INFO - === Démarrage Maires ===
+2027-01-02 11:46:38,006 - INFO - WORKING_DIR: /home/runner/work/Bots/Bots/maires
+2027-01-02 11:46:38,006 - INFO - Fichier historique: /home/runner/work/Bots/Bots/maires/tweeted_maires.txt
+2027-01-02 11:46:38,073 - INFO - Historique chargé: 1986 maires déjà tweetés
+2027-01-02 11:46:38,089 - INFO - Nombre de maires actifs uniques: 34637
+2027-01-02 11:46:38,089 - INFO - Nombre de maires déjà tweetés: 1986
+2027-01-02 11:46:38,090 - INFO - Sélectionné: 34020 - Cécile SEGUIN (nouveau maire)
+2027-01-02 11:46:38,091 - INFO - Tweet: 🏛 La #maire de Azillanet (Hérault) est Cécile SEGUIN (53 ans) #MairesdeFrance 🇫🇷
+2027-01-02 11:46:38,293 - INFO - Sauvegarde effectuée: 34020 - Cécile SEGUIN
+2027-01-02 11:46:38,293 - INFO - Succès: Response(data={'edit_history_tweet_ids': [''], 'id': '2139327503118573916', 'text': '🏛 La #maire de Azillanet (Hérault) est Cécile SEGUIN (53 ans) #MairesdeFrance 🇫🇷'}, includes={}, errors=[], meta={})
+2027-01-02 11:46:38,295 - INFO - === Fin ===
